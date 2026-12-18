@@ -4,13 +4,15 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title id="meta-title">Salman Farshi | Personal Portfolio &amp; Digital Project Hub</title>
-  <meta id="meta-desc" name="description" content="Official Personal Portfolio &amp; Digital Project Hub of Salman Farshi (সালমান ফারসী) - Digital Creator, Web App Builder &amp; Dakhil 2027 Student from Narsingdi, Bangladesh." />
+  <meta id="meta-desc" name="description" content="Official Personal Portfolio &amp; Digital Project Hub of Salman Farshi (সালমান ফারসী) - Building Simple Digital Solutions for Everyday Life." />
   <meta name="keywords" content="Salman Farshi, সালমান ফারসী, Portfolio, Project Hub, Web App Builder, Certificate Generator, Note Pro, Narsingdi, Dakhil 2027" />
   <meta name="author" content="Salman Farshi" />
+  <meta name="theme-color" content="#064e3b" />
   <meta id="meta-robots" name="robots" content="index, follow" />
-  <link id="meta-canonical" rel="canonical" href="https://salmanfarshi1630.github.io/salman-official-v4/" />
+  <link id="meta-canonical" rel="canonical" href="https://salmanfarshi1630.github.io/salman-farshi-website/" />
 
-  <!-- Official Favicon -->
+  <!-- PWA & Icons -->
+  <link rel="manifest" href="./manifest.json" />
   <link id="site-favicon" rel="icon" type="image/png" href="https://res.cloudinary.com/na4ukis6/image/upload/f_auto,q_auto/1000127790" />
   <link rel="apple-touch-icon" href="https://res.cloudinary.com/na4ukis6/image/upload/f_auto,q_auto/1000127790" />
 
@@ -18,16 +20,16 @@
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Salman Farshi | Personal Portfolio &amp; Digital Project Hub" />
   <meta property="og:description" content="Explore 23+ web apps, certificate generators, note apps, and digital tools crafted by Salman Farshi." />
-  <meta property="og:url" content="https://salmanfarshi1630.github.io/salman-official-v4/" />
+  <meta property="og:url" content="https://salmanfarshi1630.github.io/salman-farshi-website/" />
   <meta property="og:image" content="https://res.cloudinary.com/na4ukis6/image/upload/f_auto,q_auto/1000127790" />
 
   <!-- Twitter Cards -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Salman Farshi | Personal Portfolio &amp; Digital Project Hub" />
-  <meta name="twitter:description" content="Digital Creator, Web App Builder &amp; Dakhil 2027 Student from Raipura, Narsingdi, Bangladesh." />
+  <meta name="twitter:description" content="Building Simple Digital Solutions for Everyday Life — Raipura, Narsingdi, Bangladesh." />
   <meta name="twitter:image" content="https://res.cloudinary.com/na4ukis6/image/upload/f_auto,q_auto/1000127790" />
 
-  <!-- JSON-LD Structured Data (Person & WebSite Schema) -->
+  <!-- JSON-LD Structured Data -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -36,41 +38,27 @@
         "@type": "Person",
         "name": "Salman Farshi",
         "alternateName": "সালমান ফারসী",
-        "url": "https://salmanfarshi1630.github.io/salman-official-v4/",
+        "url": "https://salmanfarshi1630.github.io/salman-farshi-website/",
         "image": "https://res.cloudinary.com/na4ukis6/image/upload/f_auto,q_auto/1000127790",
         "email": "mailto:salmanfarshi1630@gmail.com",
         "jobTitle": "Digital Creator & Web App Builder",
-        "homeLocation": {
-          "@type": "Place",
-          "name": "Raipura, Narsingdi, Bangladesh"
-        },
-        "alumniOf": {
-          "@type": "EducationalOrganization",
-          "name": "Rajnagar Jannatul Ulum Dakhil Madrasa"
-        },
-        "sameAs": [
-          "https://salmanfarshi1630.github.io/",
-          "https://github.com/salmanfarshi1630"
-        ]
+        "homeLocation": { "@type": "Place", "name": "Raipura, Narsingdi, Bangladesh" },
+        "sameAs": ["https://salmanfarshi1630.github.io/", "https://github.com/salmanfarshi1630"]
       },
       {
         "@type": "WebSite",
         "name": "Salman Farshi | Personal Portfolio & Digital Project Hub",
-        "url": "https://salmanfarshi1630.github.io/salman-official-v4/"
+        "url": "https://salmanfarshi1630.github.io/salman-farshi-website/"
       }
     ]
   }
   </script>
 
-  <!-- Google Fonts -->
+  <!-- Fonts & Icons -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Hind+Siliguri:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-
-  <!-- Font Awesome 6 -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
-
-  <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
@@ -80,15 +68,15 @@
           colors: {
             emeraldDeep: '#022c22',
             emeraldBrand: '#064e3b',
-            emeraldMid: '#0d9488',
+            emeraldMid: '#047857',
             goldBrand: '#d4af37',
             goldLight: '#f5d061',
-            goldAmber: '#f59e0b',
+            goldAmber: '#f59e0b'
           },
           fontFamily: {
-            sans: ['"Plus Jakarta Sans"', '"Hind Siliguri"', 'sans-serif'],
-            bengali: ['"Hind Siliguri"', 'sans-serif'],
-            arabic: ['"Amiri"', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'Nikosh', '"Hind Siliguri"', 'sans-serif'],
+            bengali: ['Nikosh', '"Hind Siliguri"', 'sans-serif'],
+            arabic: ['"Amiri"', 'serif']
           }
         }
       }
@@ -96,8 +84,8 @@
   </script>
 
   <style>
-    body { font-family: 'Plus Jakarta Sans', 'Hind Siliguri', sans-serif; overflow-x: hidden; }
-    .font-bn { font-family: 'Hind Siliguri', sans-serif; }
+    body { font-family: 'Plus Jakarta Sans', 'Nikosh', 'Hind Siliguri', sans-serif; overflow-x: hidden; }
+    .font-bn { font-family: 'Nikosh', 'Hind Siliguri', sans-serif; }
     .font-ar { font-family: 'Amiri', serif; }
     .gold-gradient-text {
       background: linear-gradient(135deg, #d4af37 0%, #f5d061 50%, #d4af37 100%);
@@ -106,64 +94,74 @@
       background-clip: text;
     }
     .emerald-hero-bg {
-      background: radial-gradient(circle at top right, #0d9488 0%, #064e3b 45%, #022c22 100%);
+      background: radial-gradient(circle at top right, #065f46 0%, #064e3b 45%, #022c22 100%);
     }
     .visiting-card {
       position: relative;
       overflow: hidden;
-      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+      transition: transform 0.2s ease, border-color 0.2s ease;
     }
     .visiting-card::before {
       content: '';
       position: absolute;
       top: 0; left: 0; width: 100%; height: 3px;
-      background: linear-gradient(90deg, #064e3b, #0d9488, #d4af37);
+      background: linear-gradient(90deg, #064e3b, #d4af37, #047857);
     }
-    .visiting-card:hover { transform: translateY(-4px); }
+    .visiting-card:hover { transform: translateY(-3px); }
     .gold-border { border: 1px solid rgba(212, 175, 55, 0.35); }
     .no-scrollbar::-webkit-scrollbar { display: none; }
     .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
   </style>
 </head>
 
-<body class="bg-slate-50 text-slate-900 dark:bg-[#021914] dark:text-slate-100 transition-colors duration-300">
+<body class="bg-slate-50 text-slate-900 dark:bg-[#021914] dark:text-slate-100 transition-colors duration-200">
 
   <!-- Toast Container -->
-  <div id="toast-container" class="fixed bottom-5 right-5 z-[150] flex flex-col gap-2 pointer-events-none"></div>
+  <div id="toast-container" class="fixed bottom-5 right-5 z-[160] flex flex-col gap-2 pointer-events-none max-w-sm"></div>
 
-  <!-- ======================== STICKY HEADER ======================== -->
-  <header class="sticky top-0 z-40 bg-white/95 dark:bg-[#022c22]/95 backdrop-blur-md border-b border-teal-900/15 dark:border-goldBrand/25 shadow-sm">
+  <!-- PWA Install Banner -->
+  <div id="pwa-install-banner" class="hidden fixed bottom-4 left-4 right-4 sm:left-auto sm:right-5 sm:max-w-md z-[140] bg-emeraldDeep text-white border border-goldBrand/50 rounded-2xl p-4 shadow-2xl flex items-center justify-between gap-3">
+    <div class="text-xs">
+      <div class="font-bold text-goldLight">Install Salman Farshi Hub</div>
+      <div class="text-emerald-100/80">Add to your home screen for quick mobile access.</div>
+    </div>
+    <div class="flex items-center gap-2 shrink-0">
+      <button id="pwa-install-btn" class="px-3 py-1.5 rounded-xl bg-goldBrand text-emeraldDeep font-bold text-xs">Install</button>
+      <button onclick="document.getElementById('pwa-install-banner').classList.add('hidden')" class="text-emerald-200 hover:text-white text-xs px-1.5">✕</button>
+    </div>
+  </div>
+
+  <!-- ======================== HEADER ======================== -->
+  <header class="sticky top-0 z-40 bg-white/95 dark:bg-[#022c22]/95 backdrop-blur-md border-b border-emerald-900/10 dark:border-goldBrand/20 shadow-sm">
     <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-2">
       <a href="#home" class="flex items-center gap-2.5 group shrink-0">
         <img src="https://res.cloudinary.com/na4ukis6/image/upload/f_auto,q_auto/1000127790" alt="Salman Farshi Official Logo" class="site-logo-img w-10 h-10 rounded-full object-cover ring-2 ring-goldBrand/70 bg-emeraldDeep shrink-0" />
         <div class="leading-tight">
-          <div id="header-site-name" class="font-bold text-sm sm:text-base text-emeraldBrand dark:text-goldLight group-hover:text-emeraldMid transition-colors">Salman Farshi</div>
+          <div id="header-site-name" class="font-bold text-sm sm:text-base text-emeraldBrand dark:text-goldLight">Salman Farshi</div>
           <div class="text-[11px] text-slate-500 dark:text-emerald-200/70">Project Hub</div>
         </div>
       </a>
 
-      <nav class="hidden xl:flex items-center gap-5 text-sm font-medium">
-        <a href="#home" class="hover:text-emeraldMid dark:hover:text-goldLight transition-colors">Home</a>
-        <a href="#about" class="hover:text-emeraldMid dark:hover:text-goldLight transition-colors">About</a>
-        <a href="#projects" class="hover:text-emeraldMid dark:hover:text-goldLight transition-colors">Projects</a>
-        <a href="#blog" class="hover:text-emeraldMid dark:hover:text-goldLight transition-colors">Blog</a>
-        <a href="#achievements" class="hover:text-emeraldMid dark:hover:text-goldLight transition-colors">Achievements</a>
-        <a href="#certificates" class="hover:text-emeraldMid dark:hover:text-goldLight transition-colors">Certificates</a>
-        <a href="#gallery" class="hover:text-emeraldMid dark:hover:text-goldLight transition-colors">Gallery</a>
-        <a href="#contact" class="hover:text-emeraldMid dark:hover:text-goldLight transition-colors">Contact</a>
+      <nav class="hidden xl:flex items-center gap-5 text-sm font-medium" aria-label="Primary Navigation">
+        <a href="#home" class="hover:text-emeraldMid dark:hover:text-goldLight">Home</a>
+        <a href="#about" class="hover:text-emeraldMid dark:hover:text-goldLight">About</a>
+        <a href="#featured" class="hover:text-emeraldMid dark:hover:text-goldLight">Featured</a>
+        <a href="#projects" class="hover:text-emeraldMid dark:hover:text-goldLight">Projects</a>
+        <a href="#education" class="hover:text-emeraldMid dark:hover:text-goldLight">Education</a>
+        <a href="#blog" class="hover:text-emeraldMid dark:hover:text-goldLight">Blog</a>
+        <a href="#certificates" class="hover:text-emeraldMid dark:hover:text-goldLight">Certificates</a>
+        <a href="#gallery" class="hover:text-emeraldMid dark:hover:text-goldLight">Gallery</a>
+        <a href="#contact" class="hover:text-emeraldMid dark:hover:text-goldLight">Contact</a>
       </nav>
 
       <div class="flex items-center gap-2">
-        <button id="theme-toggle" aria-label="Toggle Dark or Light Mode" class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl border border-slate-200 dark:border-goldBrand/30 bg-slate-100 dark:bg-emeraldDeep flex items-center justify-center text-emeraldBrand dark:text-goldLight hover:scale-105 transition">
+        <button id="theme-toggle" aria-label="Toggle Dark or Light Mode" class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl border border-slate-200 dark:border-goldBrand/30 bg-slate-100 dark:bg-emeraldDeep flex items-center justify-center text-emeraldBrand dark:text-goldLight">
           <i id="theme-icon" class="fa-solid fa-moon"></i>
         </button>
-
-        <!-- Real Decap Turbo CMS Entry (No Demo Login) -->
-        <a href="/salman-official-v4/admin/" class="px-3 sm:px-4 py-2 rounded-xl bg-gradient-to-r from-emeraldMid to-emeraldBrand text-white border border-goldBrand/60 font-bold text-xs sm:text-sm shadow-md hover:brightness-105 active:scale-95 transition flex items-center gap-1.5">
-          <i class="fa-solid fa-shield-halved text-goldLight text-xs"></i>
-          <span>Turbo CMS</span>
-        </a>
-
+        <button onclick="openAdminEntry()" class="px-3 sm:px-4 py-2 rounded-xl bg-gradient-to-r from-goldBrand to-goldLight text-emeraldDeep font-bold text-xs sm:text-sm shadow-md hover:brightness-105 flex items-center gap-1.5">
+          <i class="fa-solid fa-lock text-xs"></i>
+          <span>Admin Panel</span>
+        </button>
         <button id="mobile-menu-btn" aria-label="Open Navigation Menu" class="xl:hidden w-9 h-9 sm:w-10 sm:h-10 rounded-xl border border-slate-200 dark:border-goldBrand/30 flex items-center justify-center text-emeraldBrand dark:text-goldLight">
           <i class="fa-solid fa-bars"></i>
         </button>
@@ -171,33 +169,25 @@
     </div>
 
     <div id="mobile-menu" class="hidden xl:hidden bg-white dark:bg-[#022c22] border-t border-slate-200 dark:border-goldBrand/20 px-4 py-4 shadow-lg">
-      <div class="flex items-center gap-3 pb-3 mb-3 border-b border-slate-100 dark:border-goldBrand/15">
-        <img src="https://res.cloudinary.com/na4ukis6/image/upload/f_auto,q_auto/1000127790" alt="Salman Farshi Logo" class="site-logo-img w-9 h-9 rounded-full object-cover ring-2 ring-goldBrand/60" />
-        <div>
-          <div class="font-bold text-sm text-emeraldBrand dark:text-goldLight">Salman Farshi</div>
-          <div class="text-[11px] text-slate-500 dark:text-emerald-200/70">Digital Portfolio &amp; Hub</div>
-        </div>
-      </div>
       <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 text-sm font-medium">
         <a href="#home" class="mobile-nav-link px-3 py-2 rounded-lg hover:bg-emerald-50 dark:hover:bg-emeraldBrand/40">Home</a>
         <a href="#about" class="mobile-nav-link px-3 py-2 rounded-lg hover:bg-emerald-50 dark:hover:bg-emeraldBrand/40">About</a>
         <a href="#projects" class="mobile-nav-link px-3 py-2 rounded-lg hover:bg-emerald-50 dark:hover:bg-emeraldBrand/40">Projects</a>
-        <a href="#blog" class="mobile-nav-link px-3 py-2 rounded-lg hover:bg-emerald-50 dark:hover:bg-emeraldBrand/40">Blog</a>
+        <a href="#education" class="mobile-nav-link px-3 py-2 rounded-lg hover:bg-emerald-50 dark:hover:bg-emeraldBrand/40">Education</a>
         <a href="#achievements" class="mobile-nav-link px-3 py-2 rounded-lg hover:bg-emerald-50 dark:hover:bg-emeraldBrand/40">Achievements</a>
         <a href="#certificates" class="mobile-nav-link px-3 py-2 rounded-lg hover:bg-emerald-50 dark:hover:bg-emeraldBrand/40">Certificates</a>
+        <a href="#blog" class="mobile-nav-link px-3 py-2 rounded-lg hover:bg-emerald-50 dark:hover:bg-emeraldBrand/40">Blog</a>
         <a href="#gallery" class="mobile-nav-link px-3 py-2 rounded-lg hover:bg-emerald-50 dark:hover:bg-emeraldBrand/40">Gallery</a>
-        <a href="#contact" class="mobile-nav-link px-3 py-2 rounded-lg hover:bg-emerald-50 dark:hover:bg-emeraldBrand/40">Contact</a>
+        <a href="#contact" class="mobile-nav-link px-3 py-2 rounded-lg hover:bg-emerald-50 dark:hover:bg-emeraldBrand/40 col-span-2 sm:col-span-1">Contact</a>
       </div>
     </div>
   </header>
 
-  <!-- ======================== HERO SECTION ======================== -->
+  <!-- ======================== HERO & BISMILLAH ======================== -->
   <section id="home" class="emerald-hero-bg text-white relative overflow-hidden">
-    <div class="absolute inset-0 opacity-10 pointer-events-none" style="background-image: radial-gradient(#d4af37 1px, transparent 1px); background-size: 26px 26px;"></div>
-
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20 relative z-10 text-center">
       <div class="mb-6">
-        <p class="font-ar text-3xl sm:text-5xl md:text-6xl gold-gradient-text leading-relaxed tracking-wide drop-shadow-sm">
+        <p class="font-ar text-3xl sm:text-5xl md:text-6xl gold-gradient-text leading-relaxed tracking-wide">
           بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ
         </p>
         <p id="hero-bismillah-meaning" class="font-bn text-sm sm:text-base text-emerald-100/90 mt-2">
@@ -212,40 +202,46 @@
       <h1 id="hero-name" class="text-3xl sm:text-5xl font-extrabold tracking-tight">
         Salman Farshi <span class="font-bn font-bold gold-gradient-text block sm:inline sm:ml-2">(সালমান ফারসী)</span>
       </h1>
-      <p id="hero-role" class="mt-3 text-base sm:text-xl font-medium text-goldLight">
+      <p id="hero-tagline" class="mt-3 text-base sm:text-xl font-semibold text-goldLight">
+        Building Simple Digital Solutions for Everyday Life.
+      </p>
+      <p id="hero-role" class="mt-1 text-sm sm:text-base text-emerald-100/90">
         Digital Creator, Web App Builder &amp; Dakhil 2027 Student
       </p>
-      <p id="hero-intro" class="mt-4 max-w-2xl mx-auto text-sm sm:text-base text-emerald-100/85 font-bn leading-relaxed">
-        আধুনিক, দ্রুতগতির এবং ব্যবহারবান্ধব ওয়েব অ্যাপ্লিকেশন, সার্টিফিকেট জেনারেটর, নোট অ্যাপ এবং ডিজিটাল টুলস তৈরি করি। আমার সব প্রজেক্ট ও ডিজিটাল কাজ এক জায়গায় সাজানো রয়েছে এই পোর্টফোলিও হাবে।
-      </p>
+      <p id="hero-intro" class="mt-4 max-w-2xl mx-auto text-sm sm:text-base text-emerald-100/85 font-bn leading-relaxed"></p>
 
-      <div class="mt-8 inline-flex flex-wrap items-center justify-center gap-2 sm:gap-3 px-4 sm:px-6 py-3 rounded-2xl bg-white/10 backdrop-blur-md border border-goldBrand/40 shadow-lg text-xs sm:text-sm md:text-base font-semibold">
+      <div class="mt-8 inline-flex flex-wrap items-center justify-center gap-2 px-5 py-3 rounded-2xl bg-white/10 border border-goldBrand/40 text-xs sm:text-sm md:text-base font-semibold">
         <i class="fa-regular fa-calendar text-goldLight"></i>
         <span id="live-datetime-en" class="tabular-nums tracking-wide">Loading Asia/Dhaka time...</span>
       </div>
 
       <div class="mt-8 flex flex-wrap items-center justify-center gap-3 sm:gap-4">
-        <a href="#projects" class="px-6 py-3 rounded-xl bg-gradient-to-r from-goldBrand to-goldLight text-emeraldDeep font-bold shadow-lg hover:brightness-105 active:scale-95 transition flex items-center gap-2 text-sm sm:text-base">
+        <a href="#projects" class="px-6 py-3 rounded-xl bg-gradient-to-r from-goldBrand to-goldLight text-emeraldDeep font-bold shadow-lg hover:brightness-105 flex items-center gap-2 text-sm sm:text-base">
           <i class="fa-solid fa-layer-group"></i> Explore Project Hub
         </a>
-        <a href="#contact" class="px-6 py-3 rounded-xl bg-white/10 border border-goldBrand/50 text-white font-semibold hover:bg-white/20 transition flex items-center gap-2 text-sm sm:text-base">
+        <a href="#contact" class="px-6 py-3 rounded-xl bg-white/10 border border-goldBrand/50 text-white font-semibold hover:bg-white/20 flex items-center gap-2 text-sm sm:text-base">
           <i class="fa-regular fa-envelope"></i> Contact Me
         </a>
       </div>
     </div>
   </section>
 
-  <!-- ======================== ABOUT & EDUCATION ======================== -->
+  <!-- ======================== PERSONAL INTRODUCTION & SKILLS ======================== -->
   <section id="about" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-16">
     <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
       <div class="lg:col-span-2 bg-white dark:bg-[#052e24] rounded-3xl p-6 sm:p-8 shadow-sm gold-border">
         <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-100 dark:bg-emeraldBrand text-emeraldBrand dark:text-goldLight text-xs font-bold mb-4">
-          <i class="fa-solid fa-user"></i> About Me
+          <i class="fa-solid fa-user"></i> Personal Introduction
         </div>
         <h2 class="text-2xl sm:text-3xl font-bold text-emeraldBrand dark:text-white mb-4">
-          Creative Digital Builder &amp; Web App Creator
+          Practical Digital Builder &amp; Student
         </h2>
-        <p id="about-bio" class="text-slate-600 dark:text-emerald-100/85 font-bn leading-relaxed text-sm sm:text-base whitespace-pre-line"></p>
+        <p id="about-bio" class="text-slate-600 dark:text-emerald-100/85 leading-relaxed text-sm sm:text-base whitespace-pre-line"></p>
+
+        <div class="mt-6">
+          <div class="text-xs uppercase tracking-wider font-bold text-goldBrand mb-2.5">Interests</div>
+          <div id="interests-list" class="flex flex-wrap gap-2"></div>
+        </div>
 
         <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mt-6">
           <div class="p-3.5 rounded-2xl bg-slate-50 dark:bg-emeraldDeep/80 border border-slate-200 dark:border-goldBrand/20 text-center">
@@ -267,16 +263,19 @@
         </div>
       </div>
 
-      <div class="bg-gradient-to-br from-emeraldBrand to-emeraldDeep text-white rounded-3xl p-6 sm:p-8 shadow-lg border border-goldBrand/30 flex flex-col justify-between">
+      <div id="education" class="bg-gradient-to-br from-emeraldBrand to-emeraldDeep text-white rounded-3xl p-6 sm:p-8 shadow-lg border border-goldBrand/30 flex flex-col justify-between gap-6">
         <div>
           <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-goldBrand/20 text-goldLight text-xs font-bold mb-4">
             <i class="fa-solid fa-graduation-cap"></i> Education
           </div>
-          <div id="education-list" class="space-y-4"></div>
+          <div id="education-list" class="space-y-3"></div>
         </div>
-        <div class="mt-6 pt-4 border-t border-white/15 flex items-center gap-2.5 text-xs text-emerald-100/80">
-          <i class="fa-solid fa-location-dot text-goldLight"></i>
-          <span id="about-location">Raipura, Narsingdi, Bangladesh</span>
+
+        <div>
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-goldBrand/20 text-goldLight text-xs font-bold mb-3">
+            <i class="fa-solid fa-briefcase"></i> Experience &amp; Activities
+          </div>
+          <ul id="experience-list" class="space-y-2 text-xs sm:text-sm text-emerald-100/90"></ul>
         </div>
       </div>
     </div>
@@ -289,27 +288,26 @@
     </div>
   </section>
 
-  <!-- ======================== PROJECTS HUB ======================== -->
+  <!-- ======================== FEATURED & ALL PROJECTS ======================== -->
   <section id="projects" class="bg-slate-100/70 dark:bg-[#03211a] py-14 sm:py-16 border-y border-slate-200/70 dark:border-goldBrand/15">
     <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
-      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-7">
-        <div>
-          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emeraldBrand text-goldLight text-xs font-bold mb-3">
-            <i class="fa-solid fa-rocket"></i> Digital Project Hub
-          </div>
-          <h2 class="text-2xl sm:text-4xl font-extrabold text-emeraldBrand dark:text-white">My Projects &amp; Web Apps</h2>
-          <p class="text-xs sm:text-base text-slate-600 dark:text-emerald-100/75 font-bn mt-1">মোবাইলে ২ কলাম, ট্যাবলেটে ৩ কলাম ও ডেস্কটপে ৪ কলামের প্রিমিয়াম গ্রিড।</p>
-        </div>
-        <div class="text-xs sm:text-sm font-semibold text-emeraldMid dark:text-goldLight">
-          Showing <span id="projects-count">0</span> projects
-        </div>
-      </div>
-
-      <div id="featured-strip-wrapper" class="mb-7">
+      <div id="featured" class="mb-10">
         <div class="text-xs uppercase tracking-wider font-bold text-goldBrand mb-3 flex items-center gap-2">
           <i class="fa-solid fa-star"></i> Featured Projects
         </div>
         <div id="featured-projects-strip" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4"></div>
+      </div>
+
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6">
+        <div>
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emeraldBrand text-goldLight text-xs font-bold mb-3">
+            <i class="fa-solid fa-rocket"></i> All Projects
+          </div>
+          <h2 class="text-2xl sm:text-4xl font-extrabold text-emeraldBrand dark:text-white">Digital Project Hub</h2>
+        </div>
+        <div class="text-xs sm:text-sm font-semibold text-emeraldMid dark:text-goldLight">
+          Showing <span id="projects-count">0</span> published projects
+        </div>
       </div>
 
       <div class="bg-white dark:bg-[#052e24] rounded-2xl p-3 sm:p-4 shadow-sm gold-border mb-6 space-y-3">
@@ -319,7 +317,7 @@
             <input id="project-search" type="text" placeholder="Search projects..." class="w-full pl-9 pr-4 py-2.5 rounded-xl bg-slate-50 dark:bg-emeraldDeep border border-slate-200 dark:border-goldBrand/25 text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-goldBrand" />
           </div>
           <div class="md:col-span-3">
-            <select id="project-status-filter" class="w-full px-3 py-2.5 rounded-xl bg-slate-50 dark:bg-emeraldDeep border border-slate-200 dark:border-goldBrand/25 text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-goldBrand">
+            <select id="project-status-filter" class="w-full px-3 py-2.5 rounded-xl bg-slate-50 dark:bg-emeraldDeep border border-slate-200 dark:border-goldBrand/25 text-xs sm:text-sm">
               <option value="All">All Statuses</option>
               <option value="Live">Live</option>
               <option value="Beta">Beta</option>
@@ -327,7 +325,7 @@
             </select>
           </div>
           <div class="md:col-span-3">
-            <select id="project-sort" class="w-full px-3 py-2.5 rounded-xl bg-slate-50 dark:bg-emeraldDeep border border-slate-200 dark:border-goldBrand/25 text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-goldBrand">
+            <select id="project-sort" class="w-full px-3 py-2.5 rounded-xl bg-slate-50 dark:bg-emeraldDeep border border-slate-200 dark:border-goldBrand/25 text-xs sm:text-sm">
               <option value="featured">Sort: Featured First</option>
               <option value="latest">Sort: Latest First</option>
               <option value="name">Sort: Name (A-Z)</option>
@@ -341,35 +339,33 @@
     </div>
   </section>
 
-  <!-- ======================== BLOG SECTION ======================== -->
-  <section id="blog" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-16">
-    <div class="mb-7">
+  <!-- ======================== ACHIEVEMENTS & CERTIFICATES ======================== -->
+  <section id="achievements" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-16 space-y-12">
+    <div>
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emeraldBrand text-goldLight text-xs font-bold mb-3">
+        <i class="fa-solid fa-trophy"></i> Achievements
+      </div>
+      <h2 class="text-2xl sm:text-3xl font-extrabold text-emeraldBrand dark:text-white mb-6">Milestones &amp; Recognition</h2>
+      <div id="achievements-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+    </div>
+
+    <div id="certificates">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-goldBrand/20 text-emeraldBrand dark:text-goldLight text-xs font-bold mb-3">
+        <i class="fa-solid fa-certificate"></i> Certificates
+      </div>
+      <h2 class="text-2xl sm:text-3xl font-extrabold text-emeraldBrand dark:text-white mb-6">Verified Certificates</h2>
+      <div id="certificates-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+    </div>
+  </section>
+
+  <!-- ======================== BLOG ======================== -->
+  <section id="blog" class="bg-slate-100/70 dark:bg-[#03211a] py-14 sm:py-16 border-y border-slate-200/70 dark:border-goldBrand/15">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-100 dark:bg-emeraldBrand text-emeraldBrand dark:text-goldLight text-xs font-bold mb-3">
         <i class="fa-solid fa-pen-nib"></i> Blog &amp; Articles
       </div>
-      <h2 class="text-2xl sm:text-3xl font-extrabold text-emeraldBrand dark:text-white">Latest Writings &amp; Tutorials</h2>
-    </div>
-    <div id="blog-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5"></div>
-  </section>
-
-  <!-- ======================== ACHIEVEMENTS & CERTIFICATES ======================== -->
-  <section id="achievements" class="bg-slate-100/70 dark:bg-[#03211a] py-14 sm:py-16 border-y border-slate-200/70 dark:border-goldBrand/15">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
-      <div>
-        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emeraldBrand text-goldLight text-xs font-bold mb-3">
-          <i class="fa-solid fa-trophy"></i> Achievements
-        </div>
-        <h2 class="text-2xl sm:text-3xl font-extrabold text-emeraldBrand dark:text-white mb-6">Milestones &amp; Recognition</h2>
-        <div id="achievements-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
-      </div>
-
-      <div id="certificates">
-        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-goldBrand/20 text-emeraldBrand dark:text-goldLight text-xs font-bold mb-3">
-          <i class="fa-solid fa-certificate"></i> Certificates
-        </div>
-        <h2 class="text-2xl sm:text-3xl font-extrabold text-emeraldBrand dark:text-white mb-6">Verified Certificates</h2>
-        <div id="certificates-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
-      </div>
+      <h2 class="text-2xl sm:text-3xl font-extrabold text-emeraldBrand dark:text-white mb-6">Latest Writings &amp; Tutorials</h2>
+      <div id="blog-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5"></div>
     </div>
   </section>
 
@@ -382,7 +378,7 @@
     <div id="gallery-grid" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-4"></div>
   </section>
 
-  <!-- ======================== CONTACT SECTION ======================== -->
+  <!-- ======================== CONTACT & FOOTER ======================== -->
   <section id="contact" class="emerald-hero-bg text-white py-14 sm:py-16">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
       <div>
@@ -390,11 +386,11 @@
           <i class="fa-solid fa-paper-plane"></i> Get In Touch
         </div>
         <h2 class="text-3xl sm:text-4xl font-extrabold">Let’s Connect &amp; Collaborate</h2>
-        <p class="font-bn text-emerald-100/85 mt-3 text-sm sm:text-base leading-relaxed">
+        <p class="font-bn text-emerald-100/85 mt-3 text-sm sm:text-base">
           কোনো প্রজেক্ট আইডিয়া, মতামত অথবা ডিজিটাল কাজের জন্য সরাসরি আমার সাথে যোগাযোগ করতে পারেন।
         </p>
         <div class="mt-6 space-y-3 text-sm">
-          <a id="contact-email-link" href="mailto:salmanfarshi1630@gmail.com" class="flex items-center gap-3 p-3.5 rounded-2xl bg-white/10 border border-goldBrand/30 hover:bg-white/15 transition">
+          <a id="contact-email-link" href="mailto:salmanfarshi1630@gmail.com" class="flex items-center gap-3 p-3.5 rounded-2xl bg-white/10 border border-goldBrand/30 hover:bg-white/15">
             <div class="w-10 h-10 rounded-xl bg-goldBrand text-emeraldDeep flex items-center justify-center shrink-0"><i class="fa-solid fa-envelope"></i></div>
             <div>
               <div class="text-xs text-goldLight font-semibold">Email Address</div>
@@ -411,46 +407,45 @@
         </div>
       </div>
 
-      <div class="bg-white/10 backdrop-blur-md border border-goldBrand/30 rounded-3xl p-6 sm:p-8">
+      <div class="bg-white/10 border border-goldBrand/30 rounded-3xl p-6 sm:p-8">
         <h3 class="text-xl font-bold mb-4 text-goldLight">Official Links &amp; Social Media</h3>
         <div id="social-links-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-3"></div>
       </div>
     </div>
   </section>
 
-  <!-- ======================== FOOTER ======================== -->
   <footer class="bg-[#011611] text-emerald-100/75 border-t border-goldBrand/20 py-8">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm">
       <div class="flex items-center gap-3">
         <img src="https://res.cloudinary.com/na4ukis6/image/upload/f_auto,q_auto/1000127790" alt="Salman Farshi Logo" class="site-logo-img w-9 h-9 rounded-full object-cover ring-2 ring-goldBrand/60" />
-        <div class="text-left">
+        <div>
           <div class="font-bold text-goldLight leading-tight">Salman Farshi &copy; <span id="footer-year">2026</span></div>
-          <div class="text-[11px] text-emerald-200/60">Personal Portfolio &amp; Digital Project Hub</div>
+          <div class="text-[11px] text-emerald-200/60">Building Simple Digital Solutions for Everyday Life.</div>
         </div>
       </div>
-      <div class="flex flex-wrap items-center justify-center gap-4 text-xs">
+      <div class="flex flex-wrap items-center gap-4 text-xs">
         <a href="#home" class="hover:text-goldLight">Home</a>
         <a href="#projects" class="hover:text-goldLight">Projects</a>
         <a href="#blog" class="hover:text-goldLight">Blog</a>
-        <a href="/salman-official-v4/admin/" class="text-goldLight font-semibold hover:underline">Turbo CMS</a>
+        <button onclick="openAdminEntry()" class="text-goldLight font-semibold hover:underline">Admin Panel</button>
       </div>
     </div>
   </footer>
 
   <!-- ======================== MODALS ======================== -->
-  <div id="project-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/70 backdrop-blur-sm">
+  <div id="project-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/70">
     <div class="bg-white dark:bg-[#052e24] rounded-3xl max-w-2xl w-full max-h-[90vh] overflow-y-auto shadow-2xl border border-goldBrand/40">
       <div id="project-modal-content"></div>
     </div>
   </div>
 
-  <div id="blog-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/70 backdrop-blur-sm">
+  <div id="blog-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/70">
     <div class="bg-white dark:bg-[#052e24] rounded-3xl max-w-3xl w-full max-h-[90vh] overflow-y-auto shadow-2xl border border-goldBrand/40">
       <div id="blog-modal-content"></div>
     </div>
   </div>
 
-  <div id="lightbox-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/85 backdrop-blur-sm" onclick="closeModal('lightbox-modal')">
+  <div id="lightbox-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/85" onclick="closeModal('lightbox-modal')">
     <div class="max-w-4xl w-full text-center" onclick="event.stopPropagation()">
       <img id="lightbox-img" src="" alt="Preview" class="max-h-[80vh] mx-auto rounded-2xl shadow-2xl border border-goldBrand/40" />
       <p id="lightbox-caption" class="text-white font-bn mt-3 text-sm sm:text-base"></p>
@@ -458,23 +453,266 @@
     </div>
   </div>
 
+  <div id="confirm-modal" class="fixed inset-0 z-[170] hidden items-center justify-center p-4 bg-black/75">
+    <div class="bg-white dark:bg-[#052e24] rounded-2xl max-w-sm w-full p-6 border border-goldBrand/40 shadow-2xl">
+      <h3 class="font-bold text-base text-emeraldBrand dark:text-goldLight mb-2">Confirm Action</h3>
+      <p id="confirm-modal-msg" class="text-sm text-slate-600 dark:text-emerald-100/85 mb-5"></p>
+      <div class="flex justify-end gap-2">
+        <button onclick="resolveConfirm(false)" class="px-4 py-2 rounded-xl bg-slate-100 dark:bg-emeraldDeep text-xs font-bold">Cancel</button>
+        <button onclick="resolveConfirm(true)" class="px-4 py-2 rounded-xl bg-red-600 text-white text-xs font-bold">Confirm</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================== ADMIN LOGIN (LOCAL DEMO MODE) ======================== -->
+  <div id="admin-login-overlay" class="fixed inset-0 z-[110] hidden items-center justify-center p-4 emerald-hero-bg overflow-y-auto">
+    <div class="relative z-10 w-full max-w-md bg-white dark:bg-[#052e24] rounded-3xl shadow-2xl border border-goldBrand/40 p-6 sm:p-8 text-slate-900 dark:text-white">
+      <button onclick="closeAdminLogin()" aria-label="Close Login" class="absolute top-4 right-4 w-9 h-9 rounded-xl bg-slate-100 dark:bg-emeraldDeep flex items-center justify-center">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div class="text-center mb-5">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-100 text-amber-900 text-[10px] font-extrabold uppercase tracking-wider mb-3">
+          <i class="fa-solid fa-triangle-exclamation"></i> Local Demo Mode
+        </span>
+        <img src="https://res.cloudinary.com/na4ukis6/image/upload/f_auto,q_auto/1000127790" alt="Salman Farshi Logo" class="site-logo-img w-14 h-14 mx-auto rounded-full object-cover ring-2 ring-goldBrand mb-2" />
+        <h2 class="text-2xl font-extrabold text-emeraldBrand dark:text-goldLight">Admin Login</h2>
+        <p class="text-xs text-slate-500 dark:text-emerald-200/75 mt-1">Salman Farshi Project Hub Control</p>
+      </div>
+
+      <div id="login-error-box" class="hidden mb-4 p-3 rounded-xl bg-red-50 dark:bg-red-900/30 border border-red-300 text-red-700 dark:text-red-200 text-xs font-medium">
+        <span id="login-error-text"></span>
+      </div>
+
+      <form onsubmit="handleAdminLogin(event)" class="space-y-4">
+        <div>
+          <label for="login-username" class="block text-xs font-bold mb-1">Admin Username</label>
+          <input id="login-username" type="text" autocomplete="username" placeholder="SF.HUB.OWNER" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 dark:bg-emeraldDeep border border-slate-200 dark:border-goldBrand/30 text-sm" required />
+        </div>
+        <div>
+          <label for="login-password" class="block text-xs font-bold mb-1">Password</label>
+          <div class="relative">
+            <input id="login-password" type="password" autocomplete="current-password" placeholder="Enter password" class="w-full pl-3.5 pr-11 py-2.5 rounded-xl bg-slate-50 dark:bg-emeraldDeep border border-slate-200 dark:border-goldBrand/30 text-sm" required />
+            <button type="button" onclick="togglePasswordVisibility()" aria-label="Toggle Password Visibility" class="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400">
+              <i id="toggle-pw-icon" class="fa-regular fa-eye"></i>
+            </button>
+          </div>
+        </div>
+        <button id="login-submit-btn" type="submit" class="w-full py-3 rounded-xl bg-gradient-to-r from-emeraldBrand to-emeraldMid text-white font-bold text-sm shadow-lg">
+          Sign In to Dashboard
+        </button>
+      </form>
+
+      <div class="mt-4 p-3 rounded-xl bg-amber-50 dark:bg-amber-900/20 border border-amber-300/70 text-[11px] text-amber-900 dark:text-amber-100 leading-relaxed">
+        <strong>Security Notice (LOCAL DEMO MODE):</strong> Client-side verification does <em>not</em> provide real account security. Session expires automatically after 60 minutes. Connect Supabase Auth for production.
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================== SAAS ADMIN DASHBOARD ======================== -->
+  <div id="admin-dashboard-overlay" class="fixed inset-0 z-[120] hidden bg-slate-100 dark:bg-[#021914] overflow-hidden">
+    <div class="flex h-full w-full relative">
+      <div id="admin-sidebar-backdrop" onclick="toggleAdminSidebar(false)" class="fixed inset-0 bg-black/50 z-30 hidden lg:hidden"></div>
+
+      <aside id="admin-sidebar" class="fixed lg:static inset-y-0 left-0 z-40 w-64 bg-emeraldDeep text-white border-r border-goldBrand/25 flex flex-col transform -translate-x-full lg:translate-x-0 transition-transform duration-200 shrink-0">
+        <div class="h-16 px-4 flex items-center justify-between border-b border-white/10 shrink-0">
+          <div class="flex items-center gap-2.5">
+            <img src="https://res.cloudinary.com/na4ukis6/image/upload/f_auto,q_auto/1000127790" alt="Admin Logo" class="site-logo-img w-9 h-9 rounded-full object-cover ring-2 ring-goldBrand/70" />
+            <div class="leading-tight">
+              <div class="font-bold text-sm text-goldLight">Salman Admin</div>
+              <div class="text-[10px] text-emerald-200/70">LOCAL DEMO MODE</div>
+            </div>
+          </div>
+          <button onclick="toggleAdminSidebar(false)" class="lg:hidden text-emerald-200"><i class="fa-solid fa-xmark text-lg"></i></button>
+        </div>
+        <nav id="admin-sidebar-nav" class="flex-1 overflow-y-auto p-3 space-y-2 text-xs sm:text-sm font-medium no-scrollbar"></nav>
+      </aside>
+
+      <div class="flex-1 flex flex-col min-w-0 overflow-hidden">
+        <header class="h-16 bg-white dark:bg-[#04241c] border-b border-slate-200 dark:border-goldBrand/20 px-4 sm:px-6 flex items-center justify-between gap-3 shrink-0">
+          <div class="flex items-center gap-3 min-w-0">
+            <button onclick="toggleAdminSidebar(true)" class="lg:hidden w-9 h-9 rounded-xl bg-slate-100 dark:bg-emeraldDeep flex items-center justify-center text-emeraldBrand dark:text-goldLight">
+              <i class="fa-solid fa-bars"></i>
+            </button>
+            <h1 id="admin-page-title" class="font-extrabold text-base sm:text-lg text-emeraldBrand dark:text-white truncate">Dashboard</h1>
+          </div>
+          <div class="flex items-center gap-2 shrink-0">
+            <button onclick="viewLiveSiteFromAdmin()" class="px-3 py-2 rounded-xl bg-slate-100 dark:bg-emeraldDeep text-xs font-bold text-emeraldBrand dark:text-goldLight">View Live Site</button>
+            <button onclick="handleAdminLogout()" class="px-3 py-2 rounded-xl bg-red-600 text-white text-xs font-bold">Logout</button>
+          </div>
+        </header>
+        <main id="admin-main-content" class="flex-1 overflow-y-auto p-4 sm:p-6 lg:p-8 max-w-6xl w-full mx-auto"></main>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================== APPLICATION SCRIPT ======================== -->
   <script>
+    const SCHEMA_VERSION = 3;
+    const STORAGE_KEY = 'salman_farshi_hub_v3';
+    const LEGACY_KEYS = ['salman_farshi_hub_v2'];
+    const AUTH_KEY = 'salman_farshi_auth_v1';
+    const SESSION_TTL_MS = 60 * 60 * 1000;
+    const MAX_ATTEMPTS = 5;
+    const LOCKOUT_MS = 5 * 60 * 1000;
+
     const OFFICIAL_LOGO = 'https://res.cloudinary.com/na4ukis6/image/upload/f_auto,q_auto/1000127790';
     const NOTE_PRO_THUMB = 'https://i.ibb.co/qMRbb5WK/1796793276190.jpg';
     const CATEGORIES = ['All', 'Notes App', 'Certificate', 'ID/Visiting Card', 'Search/Voter Tool', 'Memo/Docs', 'Learning', 'Other'];
 
+    const AuthModule = (() => {
+      const supabaseConfig = { enabled: false, url: '', anonKey: '' };
+
+      async function sha256Hex(input) {
+        const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(input));
+        return Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2, '0')).join('');
+      }
+
+      function readAuthState() {
+        try { return JSON.parse(localStorage.getItem(AUTH_KEY) || '{}'); } catch { return {}; }
+      }
+
+      function writeAuthState(state) {
+        localStorage.setItem(AUTH_KEY, JSON.stringify(state));
+      }
+
+      async function ensureSeededDemoAuth() {
+        const state = readAuthState();
+        if (state.salt && state.passwordHash && state.usernameHash) return state;
+        const salt = Array.from(crypto.getRandomValues(new Uint8Array(16))).map(b => b.toString(16).padStart(2, '0')).join('');
+        const initialUser = 'SF.HUB.OWNER';
+        const initialPass = 'SF!Hub#92Qx@7Lm$K8v';
+        const seeded = {
+          mode: 'LOCAL_DEMO_MODE',
+          salt,
+          usernameHash: await sha256Hex(`${salt}:${initialUser}`),
+          passwordHash: await sha256Hex(`${salt}:${initialPass}`),
+          failedAttempts: 0,
+          lockoutUntil: 0,
+          sessionExpiresAt: 0
+        };
+        writeAuthState(seeded);
+        return seeded;
+      }
+
+      async function verifyLogin(username, password) {
+        const state = await ensureSeededDemoAuth();
+        const now = Date.now();
+        if (state.lockoutUntil && now < state.lockoutUntil) {
+          const secs = Math.ceil((state.lockoutUntil - now) / 1000);
+          return { ok: false, error: `Too many failed attempts. Locked for ${secs}s.` };
+        }
+        const uHash = await sha256Hex(`${state.salt}:${username.trim()}`);
+        const pHash = await sha256Hex(`${state.salt}:${password}`);
+        if (uHash === state.usernameHash && pHash === state.passwordHash) {
+          state.failedAttempts = 0;
+          state.lockoutUntil = 0;
+          state.sessionExpiresAt = now + SESSION_TTL_MS;
+          writeAuthState(state);
+          return { ok: true, mode: supabaseConfig.enabled ? 'SUPABASE' : 'LOCAL_DEMO_MODE' };
+        }
+        state.failedAttempts = (state.failedAttempts || 0) + 1;
+        if (state.failedAttempts >= MAX_ATTEMPTS) {
+          state.lockoutUntil = now + LOCKOUT_MS;
+          state.failedAttempts = 0;
+        }
+        writeAuthState(state);
+        return { ok: false, error: 'Invalid username or password.' };
+      }
+
+      function hasValidSession() {
+        const state = readAuthState();
+        return Boolean(state.sessionExpiresAt && Date.now() < state.sessionExpiresAt);
+      }
+
+      function logout() {
+        const state = readAuthState();
+        state.sessionExpiresAt = 0;
+        writeAuthState(state);
+      }
+
+      async function changePassword(currentPass, newPass) {
+        const state = await ensureSeededDemoAuth();
+        const curHash = await sha256Hex(`${state.salt}:${currentPass}`);
+        if (curHash !== state.passwordHash) return { ok: false, error: 'Current password is incorrect.' };
+        if (newPass.length < 10) return { ok: false, error: 'New password must be at least 10 characters.' };
+        state.passwordHash = await sha256Hex(`${state.salt}:${newPass}`);
+        writeAuthState(state);
+        return { ok: true };
+      }
+
+      function getSupabaseGuide() {
+        return {
+          status: supabaseConfig.enabled ? 'Enabled' : 'Not Connected (Local Demo Mode)',
+          steps: [
+            'Create a project in Supabase and enable Email/Password Auth.',
+            'Invite only Salman Farshi’s admin email (disable public signups).',
+            'Replace AuthModule.verifyLogin / logout / changePassword with supabase.auth calls.',
+            'Store portfolio records in a Postgres table protected by Row Level Security (RLS).'
+          ]
+        };
+      }
+
+      return { ensureSeededDemoAuth, verifyLogin, hasValidSession, logout, changePassword, getSupabaseGuide };
+    })();
+
+    const ADMIN_GROUPS = [
+      { title: 'OVERVIEW', items: [{ id: 'dashboard', label: 'Dashboard', icon: 'fa-solid fa-chart-pie' }] },
+      {
+        title: 'CONTENT MANAGEMENT',
+        items: [
+          { id: 'projects', label: 'Projects', icon: 'fa-solid fa-layer-group' },
+          { id: 'blogs', label: 'Blog Posts', icon: 'fa-solid fa-pen-nib' },
+          { id: 'education', label: 'Education', icon: 'fa-solid fa-graduation-cap' },
+          { id: 'skills', label: 'Skills', icon: 'fa-solid fa-wand-magic-sparkles' },
+          { id: 'certificates', label: 'Certificates', icon: 'fa-solid fa-certificate' },
+          { id: 'achievements', label: 'Achievements', icon: 'fa-solid fa-trophy' },
+          { id: 'gallery', label: 'Gallery', icon: 'fa-regular fa-images' },
+          { id: 'media', label: 'Media Library', icon: 'fa-solid fa-photo-film' }
+        ]
+      },
+      {
+        title: 'PERSONAL BRAND',
+        items: [
+          { id: 'profile', label: 'Profile & About', icon: 'fa-solid fa-user-tie' },
+          { id: 'socials', label: 'Social Links', icon: 'fa-solid fa-share-nodes' },
+          { id: 'contact_admin', label: 'Contact Information', icon: 'fa-solid fa-address-book' }
+        ]
+      },
+      {
+        title: 'SYSTEM MANAGEMENT',
+        items: [
+          { id: 'settings', label: 'Website Settings', icon: 'fa-solid fa-gear' },
+          { id: 'seo', label: 'SEO Settings', icon: 'fa-solid fa-magnifying-glass-chart' },
+          { id: 'appearance', label: 'Appearance', icon: 'fa-solid fa-palette' },
+          { id: 'backup', label: 'Backup & Restore', icon: 'fa-solid fa-database' },
+          { id: 'security', label: 'Account Security', icon: 'fa-solid fa-shield-halved' }
+        ]
+      },
+      { title: 'ACCOUNT', items: [{ id: 'logout', label: 'Logout', icon: 'fa-solid fa-right-from-bracket' }] }
+    ];
+
     const DEFAULT_DATA = {
+      schemaVersion: SCHEMA_VERSION,
       profile: {
         siteName: 'Salman Farshi',
         nameEn: 'Salman Farshi',
         nameBn: 'সালমান ফারসী',
+        tagline: 'Building Simple Digital Solutions for Everyday Life.',
         role: 'Digital Creator, Web App Builder & Dakhil 2027 Student',
         bismillahMeaning: 'পরম করুণাময় অসীম দয়ালু আল্লাহর নামে শুরু করছি।',
         intro: 'আধুনিক, দ্রুতগতির এবং ব্যবহারবান্ধব ওয়েব অ্যাপ্লিকেশন, সার্টিফিকেট জেনারেটর, নোট অ্যাপ এবং ডিজিটাল টুলস তৈরি করি। আমার সব প্রজেক্ট ও ডিজিটাল কাজ এক জায়গায় সাজানো রয়েছে এই পোর্টফোলিও হাবে।',
-        bio: 'আসসালামু আলাইকুম! আমি সালমান ফারসী। পড়াশোনার পাশাপাশি আমি ওয়েব অ্যাপ্লিকেশন, সার্টিফিকেট জেনারেটর, আইডি কার্ড ও ভিজিটিং কার্ড মেকার, নোট অ্যাপ এবং বিভিন্ন প্রয়োজনীয় ডিজিটাল টুলস তৈরি করতে ভালোবাসি। আমার লক্ষ্য হলো সহজ, সুন্দর এবং মোবাইল-বান্ধব সমাধান তৈরি করা যা দৈনন্দিন কাজকে আরও গতিশীল করে তোলে।',
+        bio: 'My name is Salman Farshi. I am interested in technology, digital innovation, education, and building useful digital solutions. I create practical web applications, certificate generators, ID card tools, note-taking applications, and everyday digital utilities. I enjoy learning new technologies and experimenting with AI-powered development tools. My goal is to develop simple, accessible, and useful digital solutions that help ordinary people.',
         logoUrl: OFFICIAL_LOGO,
         email: 'salmanfarshi1630@gmail.com',
         location: 'Raipura, Narsingdi, Bangladesh',
+        interests: ['Web Development', 'Artificial Intelligence', 'Digital Innovation', 'Education Technology', 'Public Service', 'Islamic Learning', 'Problem Solving'],
+        experience: [
+          'Ansar VDP training experience',
+          'Experience working as an Assistant Computer Operator',
+          'Practical experience creating and publishing web applications',
+          'Experience with GitHub Pages and AI-assisted development'
+        ],
         socials: [
           { label: 'Old Portfolio Website', url: 'https://salmanfarshi1630.github.io/', icon: 'fa-solid fa-globe' },
           { label: 'GitHub Profile', url: 'https://github.com/salmanfarshi1630', icon: 'fa-brands fa-github' },
@@ -484,11 +722,12 @@
       },
       seo: {
         metaTitle: 'Salman Farshi | Personal Portfolio & Digital Project Hub',
-        metaDescription: 'Official Personal Portfolio & Digital Project Hub of Salman Farshi - Web App Builder & Dakhil 2027 Student from Narsingdi, Bangladesh.',
-        canonicalUrl: 'https://salmanfarshi1630.github.io/salman-official-v4/',
+        metaDescription: 'Official Personal Portfolio & Digital Project Hub of Salman Farshi - Building Simple Digital Solutions for Everyday Life.',
+        canonicalUrl: 'https://salmanfarshi1630.github.io/salman-farshi-website/',
         robots: 'index, follow'
       },
       education: [
+        { institution: 'Madrasa Education & Hifz-ul-Quran', degree: 'Completed Hifz-ul-Quran & Previous Madrasa Learning', batch: 'FOUNDATION', details: 'Islamic Studies & Memorization' },
         { institution: 'Rajnagar Jannatul Ulum Dakhil Madrasa', degree: 'Dakhil (SSC Equivalent)', batch: 'DAKHIL 2027 BATCH', details: 'Raipura, Narsingdi, Bangladesh' }
       ],
       skills: [
@@ -522,41 +761,17 @@
         { id: 'p18', name: 'Certificate Pro V4', description: 'সার্টিফিকেট প্রো জেনারেটর (V4)।', category: 'Certificate', version: 'V4', status: 'Live', liveUrl: 'https://salmansteadys.github.io/Certificate-Pro-V4/', githubUrl: '', thumbnail: '', featured: false, latest: false },
         { id: 'p19', name: 'Certificate Pro V2', description: 'সার্টিফিকেট প্রো জেনারেটর (V2)।', category: 'Certificate', version: 'V2', status: 'Archived', liveUrl: 'https://salmansteadys.github.io/Certificate-Pro-V2/', githubUrl: '', thumbnail: '', featured: false, latest: false },
         { id: 'p20', name: 'Memo Generator V001', description: 'মেমো ও ডকুমেন্ট তৈরির ওয়েব অ্যাপ (Memo-V001)।', category: 'Memo/Docs', version: 'V001', status: 'Live', liveUrl: 'https://salmansteadys.github.io/Memo-V001/', githubUrl: '', thumbnail: '', featured: false, latest: false },
-        { id: 'p21', name: 'Web Project V1', description: 'অস্থায়ী নাম (V1)। CMS থেকে আপডেট করুন।', category: 'Other', version: 'V1', status: 'Live', liveUrl: 'https://salmansteadys.github.io/V1/', githubUrl: '', thumbnail: '', featured: false, latest: false },
-        { id: 'p22', name: 'Simms V1', description: 'অস্থায়ী নাম (Simms-V1)। CMS থেকে বিস্তারিত দিন।', category: 'Other', version: 'V1', status: 'Live', liveUrl: 'https://salmansteadys.github.io/Simms-V1/', githubUrl: '', thumbnail: '', featured: false, latest: false },
+        { id: 'p21', name: 'Web Project V1', description: 'অস্থায়ী নাম (V1)। Admin থেকে আপডেট করুন।', category: 'Other', version: 'V1', status: 'Live', liveUrl: 'https://salmansteadys.github.io/V1/', githubUrl: '', thumbnail: '', featured: false, latest: false },
+        { id: 'p22', name: 'Simms V1', description: 'অস্থায়ী নাম (Simms-V1)। Admin থেকে বিস্তারিত দিন।', category: 'Other', version: 'V1', status: 'Live', liveUrl: 'https://salmansteadys.github.io/Simms-V1/', githubUrl: '', thumbnail: '', featured: false, latest: false },
         { id: 'p23', name: 'Word Learning V1', description: 'শব্দ শেখার ও অনুশীলনের ওয়েব অ্যাপ (V1)।', category: 'Learning', version: 'V1', status: 'Live', liveUrl: 'https://salmansteadys.github.io/word-learning-V1/', githubUrl: '', thumbnail: '', featured: false, latest: true }
       ],
       blogs: [
-        {
-          id: 'b1',
-          title: 'আমার নতুন ডিজিটাল প্রজেক্ট হাবে স্বাগতম!',
-          slug: 'welcome-to-my-digital-project-hub',
-          author: 'Salman Farshi',
-          category: 'Announcement',
-          publishDate: '2026-12-18',
-          readingTime: '2 min read',
-          status: 'Published',
-          coverImage: NOTE_PRO_THUMB,
-          metaDescription: 'সালমান ফারসীর নতুন প্রফেশনাল পোর্টফোলিও এবং ২৩টি প্রজেক্টের সমন্বয়ে তৈরি ডিজিটাল হাব সম্পর্কে জানুন।',
-          content: 'আসসালামু আলাইকুম! আজ থেকে আমার সবগুলো ওয়েব অ্যাপ্লিকেশন, সার্টিফিকেট জেনারেটর, নোট অ্যাপ এবং ডিজিটাল টুলস এই একটি আধুনিক পোর্টফোলিও হাবে সাজানো থাকছে।\n\nএখানে আপনারা ক্যাটাগরি অনুযায়ী প্রতিটি প্রজেক্ট খুঁজে পাবেন, সার্চ করতে পারবেন এবং সরাসরি লাইভ ডেমো দেখতে পারবেন। Decap Turbo CMS-এর মাধ্যমে এখন নিরাপদ Authentication-সহ কনটেন্ট পরিচালনা করা যাবে।'
-        },
-        {
-          id: 'b2',
-          title: 'মোবাইল থেকেই কীভাবে ওয়েব অ্যাপ তৈরি ও পরিচালনা করবেন',
-          slug: 'how-to-manage-web-apps-from-mobile',
-          author: 'Salman Farshi',
-          category: 'Tips & Tricks',
-          publishDate: '2026-12-15',
-          readingTime: '3 min read',
-          status: 'Published',
-          coverImage: '',
-          metaDescription: 'কম্পিউটার ছাড়াই মোবাইল দিয়ে কীভাবে নিজের পোর্টফোলিও ও প্রজেক্ট পরিচালনা করা যায়।',
-          content: 'সঠিক টুলস ও মোবাইল-ফ্রেন্ডলি ড্যাশবোর্ড থাকলে স্মার্টফোন দিয়েও সবকিছু সুন্দরভাবে নিয়ন্ত্রণ করা সম্ভব।\n\n১. সবসময় রেসপন্সিভ ডিজাইন ব্যবহার করুন।\n২. GitHub Commit-এর মাধ্যমে ভার্সন হিস্টোরি রাখুন।\n৩. নিয়মিত নতুন আইডিয়া নোট অ্যাপে লিখে রাখুন।'
-        }
+        { id: 'b1', title: 'আমার নতুন ডিজিটাল প্রজেক্ট হাবে স্বাগতম!', slug: 'welcome-to-my-digital-project-hub', author: 'Salman Farshi', category: 'Announcement', publishDate: '2026-12-18', readingTime: '2 min read', status: 'Published', coverImage: NOTE_PRO_THUMB, seoTitle: 'Welcome to Salman Farshi Digital Project Hub', metaDescription: 'সালমান ফারসীর নতুন প্রফেশনাল পোর্টফোলিও এবং ২৩টি প্রজেক্টের সমন্বয়ে তৈরি ডিজিটাল হাব সম্পর্কে জানুন।', content: 'আসসালামু আলাইকুম! আজ থেকে আমার সবগুলো ওয়েব অ্যাপ্লিকেশন, সার্টিফিকেট জেনারেটর, নোট অ্যাপ এবং ডিজিটাল টুলস এই একটি আধুনিক পোর্টফোলিও হাবে সাজানো থাকছে।' },
+        { id: 'b2', title: 'মোবাইল থেকেই কীভাবে ওয়েব অ্যাপ তৈরি ও পরিচালনা করবেন', slug: 'how-to-manage-web-apps-from-mobile', author: 'Salman Farshi', category: 'Tips & Tricks', publishDate: '2026-12-15', readingTime: '3 min read', status: 'Published', coverImage: '', seoTitle: 'Manage Web Apps from Mobile', metaDescription: 'কম্পিউটার ছাড়াই মোবাইল দিয়ে কীভাবে নিজের পোর্টফোলিও ও প্রজেক্ট পরিচালনা করা যায়।', content: 'সঠিক টুলস ও মোবাইল-ফ্রেন্ডলি ড্যাশবোর্ড থাকলে স্মার্টফোন দিয়েও সবকিছু সুন্দরভাবে নিয়ন্ত্রণ করা সম্ভব।' }
       ],
       achievements: [
         { id: 'a1', title: '23+ Live Web Projects Published', date: '2026', description: 'সফলভাবে সার্টিফিকেট জেনারেটর, নোট অ্যাপ, আইডি কার্ড ও ইউটিলিটি টুলসহ ২৩টির বেশি প্রজেক্ট লাইভ করা হয়েছে।' },
-        { id: 'a2', title: 'Launched Decap Turbo Project Hub', date: '2026', description: 'Emerald, Teal & Gold থিমে Decap Turbo CMS-সহ নতুন প্রজেক্ট হাব তৈরি।' }
+        { id: 'a2', title: 'Launched Premium Digital Hub', date: '2026', description: 'Emerald & Gold থিমে SaaS Admin Dashboard সহ নতুন প্রজেক্ট হাব তৈরি।' }
       ],
       certificates: [
         { id: 'c1', title: 'Web Design & Digital Creation', issuer: 'Self-Learned & Practice', date: '2026', imageUrl: '' },
@@ -565,45 +780,93 @@
       gallery: [
         { id: 'g1', caption: 'MY SIMPLE NOTES PRO — Project Visual', url: NOTE_PRO_THUMB },
         { id: 'g2', caption: 'Salman Farshi — Official Brand Logo', url: OFFICIAL_LOGO }
+      ],
+      activities: [
+        { text: 'Upgraded portfolio to v3 with salted auth & PWA', time: 'Today' },
+        { text: 'Preserved all 23 live project records', time: 'Today' }
       ]
     };
 
-    let siteData = JSON.parse(JSON.stringify(DEFAULT_DATA));
+    function safeParse(raw) { try { return JSON.parse(raw); } catch { return null; } }
+
+    function migrateData(rawObj) {
+      const base = JSON.parse(JSON.stringify(DEFAULT_DATA));
+      if (!rawObj || typeof rawObj !== 'object') return base;
+      return {
+        ...base,
+        ...rawObj,
+        profile: { ...base.profile, ...(rawObj.profile || {}) },
+        seo: { ...base.seo, ...(rawObj.seo || {}) },
+        projects: Array.isArray(rawObj.projects) && rawObj.projects.length ? rawObj.projects : base.projects,
+        blogs: Array.isArray(rawObj.blogs) && rawObj.blogs.length ? rawObj.blogs : base.blogs,
+        education: Array.isArray(rawObj.education) && rawObj.education.length ? rawObj.education : base.education,
+        skills: Array.isArray(rawObj.skills) && rawObj.skills.length ? rawObj.skills : base.skills,
+        achievements: Array.isArray(rawObj.achievements) ? rawObj.achievements : base.achievements,
+        certificates: Array.isArray(rawObj.certificates) ? rawObj.certificates : base.certificates,
+        gallery: Array.isArray(rawObj.gallery) ? rawObj.gallery : base.gallery,
+        activities: Array.isArray(rawObj.activities) ? rawObj.activities : base.activities,
+        schemaVersion: SCHEMA_VERSION
+      };
+    }
+
+    function loadData() {
+      const current = safeParse(localStorage.getItem(STORAGE_KEY));
+      if (current) return migrateData(current);
+      for (const k of LEGACY_KEYS) {
+        const legacy = safeParse(localStorage.getItem(k));
+        if (legacy) {
+          const migrated = migrateData(legacy);
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(migrated));
+          return migrated;
+        }
+      }
+      return JSON.parse(JSON.stringify(DEFAULT_DATA));
+    }
+
+    let siteData = loadData();
     let activeCategory = 'All';
+    let currentAdminTab = 'dashboard';
+    let editingProjectIdx = null;
+    let editingBlogIdx = null;
+    let confirmResolver = null;
+    const collapsedGroups = new Set();
+    let deferredPrompt = null;
+
+    function saveData(activityText) {
+      if (activityText) {
+        siteData.activities = [{ text: activityText, time: new Date().toLocaleTimeString('en-US', { hour: '2-digit', minute: '2-digit' }) }, ...(siteData.activities || [])].slice(0, 15);
+      }
+      siteData.schemaVersion = SCHEMA_VERSION;
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(siteData)); }
+      catch { showToast('Storage limit reached. Use image URLs instead of large files.', 'error'); }
+    }
 
     function escapeHtml(str) {
       return String(str || '').replace(/[&<>"']/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m]));
     }
 
-    async function loadCmsDataIfAvailable() {
-      const files = [
-        ['src/data/site.json', 'site'],
-        ['src/data/projects.json', 'projects'],
-        ['src/data/blogs.json', 'blogs'],
-        ['src/data/pages.json', 'pages']
-      ];
-      for (const [path, key] of files) {
-        try {
-          const res = await fetch(`./${path}`, { cache: 'no-store' });
-          if (!res.ok) continue;
-          const json = await res.json();
-          if (key === 'site' && json) {
-            if (json.profile) siteData.profile = { ...siteData.profile, ...json.profile };
-            if (json.seo) siteData.seo = { ...siteData.seo, ...json.seo };
-            if (Array.isArray(json.education)) siteData.education = json.education;
-            if (Array.isArray(json.skills)) siteData.skills = json.skills;
-          } else if (key === 'projects' && Array.isArray(json.items)) {
-            siteData.projects = json.items;
-          } else if (key === 'blogs' && Array.isArray(json.items)) {
-            siteData.blogs = json.items;
-          } else if (key === 'pages' && json) {
-            if (Array.isArray(json.achievements)) siteData.achievements = json.achievements;
-            if (Array.isArray(json.certificates)) siteData.certificates = json.certificates;
-            if (Array.isArray(json.gallery)) siteData.gallery = json.gallery;
-          }
-        } catch (_) {}
-      }
-      renderAll();
+    function showToast(msg, type = 'success') {
+      const box = document.getElementById('toast-container');
+      const el = document.createElement('div');
+      el.className = `${type === 'error' ? 'bg-red-600' : 'bg-emeraldBrand border border-goldBrand/50'} text-white px-4 py-3 rounded-xl shadow-xl text-xs sm:text-sm font-medium pointer-events-auto`;
+      el.textContent = msg;
+      box.appendChild(el);
+      setTimeout(() => { el.style.opacity = '0'; setTimeout(() => el.remove(), 250); }, 3000);
+    }
+
+    function confirmAction(message) {
+      return new Promise(resolve => {
+        confirmResolver = resolve;
+        document.getElementById('confirm-modal-msg').textContent = message;
+        const m = document.getElementById('confirm-modal');
+        m.classList.remove('hidden'); m.classList.add('flex');
+      });
+    }
+
+    function resolveConfirm(val) {
+      const m = document.getElementById('confirm-modal');
+      m.classList.add('hidden'); m.classList.remove('flex');
+      if (confirmResolver) { confirmResolver(val); confirmResolver = null; }
     }
 
     function initTheme() {
@@ -626,79 +889,56 @@
     function updateLiveClock() {
       const now = new Date();
       try {
-        const dateStr = new Intl.DateTimeFormat('en-US', {
-          timeZone: 'Asia/Dhaka', weekday: 'long', month: 'long', day: 'numeric', year: 'numeric'
-        }).format(now);
-        const timeStr = new Intl.DateTimeFormat('en-US', {
-          timeZone: 'Asia/Dhaka', hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: true
-        }).format(now);
-        document.getElementById('live-datetime-en').textContent = `${dateStr} | ${timeStr} BST`;
-      } catch (e) {
-        document.getElementById('live-datetime-en').textContent = now.toDateString();
-      }
+        const d = new Intl.DateTimeFormat('en-US', { timeZone: 'Asia/Dhaka', weekday: 'long', month: 'long', day: 'numeric', year: 'numeric' }).format(now);
+        const t = new Intl.DateTimeFormat('en-US', { timeZone: 'Asia/Dhaka', hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: true }).format(now);
+        document.getElementById('live-datetime-en').textContent = `${d} | ${t} BST`;
+      } catch { document.getElementById('live-datetime-en').textContent = now.toDateString(); }
     }
 
     function renderAll() {
       const p = siteData.profile;
       const seo = siteData.seo || DEFAULT_DATA.seo;
-      document.title = seo.metaTitle || `${p.siteName} | Personal Portfolio & Digital Project Hub`;
-      document.getElementById('meta-desc').content = seo.metaDescription || '';
-      document.getElementById('meta-robots').content = seo.robots || 'index, follow';
-      document.getElementById('meta-canonical').href = seo.canonicalUrl || 'https://salmanfarshi1630.github.io/salman-official-v4/';
+      document.title = seo.metaTitle;
+      document.getElementById('meta-desc').content = seo.metaDescription;
+      document.getElementById('meta-robots').content = seo.robots;
+      document.getElementById('meta-canonical').href = seo.canonicalUrl;
       document.getElementById('site-favicon').href = p.logoUrl || OFFICIAL_LOGO;
-
       document.querySelectorAll('.site-logo-img').forEach(img => { img.src = p.logoUrl || OFFICIAL_LOGO; });
+
       document.getElementById('header-site-name').textContent = p.siteName;
       document.getElementById('hero-bismillah-meaning').textContent = p.bismillahMeaning;
       document.getElementById('hero-name').innerHTML = `${escapeHtml(p.nameEn)} <span class="font-bn font-bold gold-gradient-text block sm:inline sm:ml-2">(${escapeHtml(p.nameBn)})</span>`;
+      document.getElementById('hero-tagline').textContent = p.tagline;
       document.getElementById('hero-role').textContent = p.role;
       document.getElementById('hero-intro').textContent = p.intro;
       document.getElementById('about-bio').textContent = p.bio;
-      document.getElementById('about-location').textContent = p.location;
       document.getElementById('contact-email-text').textContent = p.email;
       document.getElementById('contact-email-link').href = `mailto:${p.email}`;
       document.getElementById('contact-location-text').textContent = p.location;
 
-      document.getElementById('stat-projects').textContent = siteData.projects.length;
+      const publishedProjects = siteData.projects.filter(pr => pr.status !== 'Draft');
+      document.getElementById('stat-projects').textContent = publishedProjects.length;
       document.getElementById('stat-blogs').textContent = siteData.blogs.filter(b => b.status === 'Published').length;
       document.getElementById('stat-certs').textContent = siteData.certificates.length;
       document.getElementById('footer-year').textContent = new Date().getFullYear();
 
-      document.getElementById('education-list').innerHTML = siteData.education.map(ed => `
-        <div class="p-4 rounded-2xl bg-white/10 border border-goldBrand/25">
-          <div class="text-xs font-bold text-goldLight uppercase tracking-wider">${escapeHtml(ed.batch)}</div>
-          <div class="font-bold text-base sm:text-lg mt-1">${escapeHtml(ed.institution)}</div>
-          <div class="text-sm text-emerald-100/85">${escapeHtml(ed.degree)}</div>
-          <div class="text-xs text-emerald-100/70 mt-1">${escapeHtml(ed.details)}</div>
-        </div>
-      `).join('');
-
-      document.getElementById('skills-grid').innerHTML = siteData.skills.map(sk => `
-        <div class="bg-white dark:bg-[#052e24] rounded-2xl p-3.5 sm:p-4 shadow-sm gold-border flex items-center gap-3">
-          <div class="w-10 h-10 rounded-xl bg-emerald-50 dark:bg-emeraldDeep text-emeraldBrand dark:text-goldLight flex items-center justify-center text-base shrink-0">
-            <i class="${escapeHtml(sk.icon || 'fa-solid fa-code')}"></i>
-          </div>
-          <div class="min-w-0">
-            <div class="font-bold text-xs sm:text-sm truncate">${escapeHtml(sk.name)}</div>
-            <div class="text-[11px] text-slate-500 dark:text-emerald-200/70 truncate">${escapeHtml(sk.category)}</div>
-          </div>
-        </div>
-      `).join('');
+      document.getElementById('interests-list').innerHTML = (p.interests || []).map(tag => `<span class="px-3 py-1 rounded-full text-xs font-semibold bg-emerald-50 dark:bg-emeraldDeep text-emeraldBrand dark:text-goldLight border border-goldBrand/25">${escapeHtml(tag)}</span>`).join('');
+      document.getElementById('experience-list').innerHTML = (p.experience || []).map(item => `<li class="flex items-start gap-2"><i class="fa-solid fa-check text-goldLight mt-1 text-xs"></i><span>${escapeHtml(item)}</span></li>`).join('');
+      document.getElementById('education-list').innerHTML = siteData.education.map(ed => `<div class="p-3.5 rounded-2xl bg-white/10 border border-goldBrand/25"><div class="text-[11px] font-bold text-goldLight uppercase">${escapeHtml(ed.batch)}</div><div class="font-bold text-sm sm:text-base">${escapeHtml(ed.institution)}</div><div class="text-xs text-emerald-100/85">${escapeHtml(ed.degree)}</div></div>`).join('');
+      document.getElementById('skills-grid').innerHTML = siteData.skills.map(sk => `<div class="bg-white dark:bg-[#052e24] rounded-2xl p-3.5 shadow-sm gold-border flex items-center gap-3"><div class="w-10 h-10 rounded-xl bg-emerald-50 dark:bg-emeraldDeep text-emeraldBrand dark:text-goldLight flex items-center justify-center shrink-0"><i class="${escapeHtml(sk.icon || 'fa-solid fa-code')}"></i></div><div class="min-w-0"><div class="font-bold text-xs sm:text-sm truncate">${escapeHtml(sk.name)}</div><div class="text-[11px] text-slate-500 dark:text-emerald-200/70 truncate">${escapeHtml(sk.category)}</div></div></div>`).join('');
 
       renderCategoryPills();
       renderFeaturedStrip();
       renderProjects();
-      renderBlogs();
       renderAchievements();
       renderCertificates();
+      renderBlogs();
       renderGallery();
       renderSocials();
     }
 
     function renderCategoryPills() {
-      document.getElementById('category-pills').innerHTML = CATEGORIES.map(cat => `
-        <button onclick="setCategory('${cat}')" class="px-3.5 py-1.5 rounded-full text-xs font-bold whitespace-nowrap transition ${cat === activeCategory ? 'bg-emeraldBrand text-goldLight shadow' : 'bg-slate-100 dark:bg-emeraldDeep text-slate-600 dark:text-emerald-100/80 hover:bg-emerald-50'}">${cat}</button>
-      `).join('');
+      document.getElementById('category-pills').innerHTML = CATEGORIES.map(cat => `<button onclick="setCategory('${cat}')" class="px-3.5 py-1.5 rounded-full text-xs font-bold whitespace-nowrap ${cat === activeCategory ? 'bg-emeraldBrand text-goldLight' : 'bg-slate-100 dark:bg-emeraldDeep text-slate-600 dark:text-emerald-100/80'}">${cat}</button>`).join('');
     }
     function setCategory(cat) { activeCategory = cat; renderCategoryPills(); renderProjects(); }
 
@@ -707,14 +947,11 @@
         return `<img src="${escapeHtml(proj.thumbnail)}" alt="${escapeHtml(proj.name)}" class="w-full ${compact ? 'h-28 sm:h-32' : 'h-24 sm:h-28'} object-cover rounded-xl bg-emeraldDeep/10" onerror="this.style.display='none'" />`;
       }
       const initials = (proj.name || 'P').split(' ').slice(0, 2).map(w => w[0]).join('').toUpperCase();
-      return `<div class="w-full ${compact ? 'h-28 sm:h-32' : 'h-24 sm:h-28'} rounded-xl bg-gradient-to-br from-emeraldBrand to-emeraldDeep flex items-center justify-center text-goldLight font-extrabold text-xl sm:text-2xl tracking-wider border border-goldBrand/25">${escapeHtml(initials)}</div>`;
+      return `<div class="w-full ${compact ? 'h-28 sm:h-32' : 'h-24 sm:h-28'} rounded-xl bg-gradient-to-br from-emeraldBrand to-emeraldDeep flex items-center justify-center text-goldLight font-extrabold text-xl border border-goldBrand/25">${escapeHtml(initials)}</div>`;
     }
 
     function renderFeaturedStrip() {
-      const featured = siteData.projects.filter(p => p.featured).slice(0, 3);
-      const wrap = document.getElementById('featured-strip-wrapper');
-      if (!featured.length) { wrap.classList.add('hidden'); return; }
-      wrap.classList.remove('hidden');
+      const featured = siteData.projects.filter(p => p.featured && p.status !== 'Draft').slice(0, 3);
       document.getElementById('featured-projects-strip').innerHTML = featured.map(proj => `
         <div class="visiting-card bg-gradient-to-br from-emeraldBrand to-emeraldDeep text-white rounded-2xl p-4 shadow-md border border-goldBrand/40 flex flex-col justify-between gap-3 h-full">
           <div>
@@ -727,8 +964,8 @@
             <p class="text-xs text-emerald-100/80 font-bn line-clamp-2 mt-0.5">${escapeHtml(proj.description)}</p>
           </div>
           <div class="flex items-center gap-2 pt-2 border-t border-white/10">
-            <a href="${escapeHtml(proj.liveUrl)}" target="_blank" rel="noopener noreferrer" class="flex-1 text-center py-2 rounded-xl bg-goldBrand text-emeraldDeep font-bold text-xs hover:brightness-105 transition">View Project</a>
-            <button onclick="openProjectModal('${proj.id}')" class="px-3 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-xs font-semibold">Details</button>
+            <a href="${escapeHtml(proj.liveUrl)}" target="_blank" rel="noopener noreferrer" class="flex-1 text-center py-2 rounded-xl bg-goldBrand text-emeraldDeep font-bold text-xs">View Project</a>
+            <button onclick="openProjectModal('${proj.id}')" class="px-3 py-2 rounded-xl bg-white/10 text-xs font-semibold">Details</button>
           </div>
         </div>
       `).join('');
@@ -740,9 +977,10 @@
       const sort = document.getElementById('project-sort').value;
 
       let list = siteData.projects.filter(p => {
+        if (p.status === 'Draft') return false;
         const matchCat = activeCategory === 'All' || p.category === activeCategory;
         const matchStatus = status === 'All' || p.status === status;
-        const matchQ = !q || p.name.toLowerCase().includes(q) || (p.description || '').toLowerCase().includes(q) || (p.category || '').toLowerCase().includes(q);
+        const matchQ = !q || p.name.toLowerCase().includes(q) || (p.description || '').toLowerCase().includes(q);
         return matchCat && matchStatus && matchQ;
       });
 
@@ -751,27 +989,21 @@
       else if (sort === 'name') list.sort((a, b) => a.name.localeCompare(b.name));
 
       document.getElementById('projects-count').textContent = list.length;
-      const grid = document.getElementById('projects-grid');
-      if (!list.length) {
-        grid.innerHTML = `<div class="col-span-full text-center py-12 text-slate-500 font-bn">কোনো প্রজেক্ট পাওয়া যায়নি।</div>`;
-        return;
-      }
-
-      grid.innerHTML = list.map(proj => `
+      document.getElementById('projects-grid').innerHTML = list.length ? list.map(proj => `
         <article class="visiting-card bg-white dark:bg-[#052e24] rounded-2xl p-2.5 sm:p-4 shadow-sm gold-border flex flex-col h-full min-w-0">
-          <div class="shrink-0">${renderProjectThumb(proj)}</div>
+          ${renderProjectThumb(proj)}
           <div class="flex flex-wrap items-center gap-1 mt-2.5 mb-1">
-            <span class="px-1.5 py-0.5 rounded-md text-[9px] sm:text-[10px] font-bold bg-goldBrand/20 text-emeraldBrand dark:text-goldLight truncate max-w-full">${escapeHtml(proj.category)}</span>
+            <span class="px-1.5 py-0.5 rounded-md text-[9px] sm:text-[10px] font-bold bg-goldBrand/20 text-emeraldBrand dark:text-goldLight truncate">${escapeHtml(proj.category)}</span>
             <span class="px-1.5 py-0.5 rounded-md text-[9px] sm:text-[10px] font-bold bg-emerald-100 text-emerald-800 dark:bg-emeraldDeep dark:text-emerald-200">${escapeHtml(proj.version)}</span>
           </div>
           <h3 class="font-bold text-xs sm:text-sm text-emeraldBrand dark:text-white leading-snug line-clamp-2 min-h-[2.4em]">${escapeHtml(proj.name)}</h3>
           <p class="mt-1 text-[11px] sm:text-xs text-slate-600 dark:text-emerald-100/75 font-bn line-clamp-2 flex-1">${escapeHtml(proj.description)}</p>
           <div class="mt-3 pt-2 border-t border-slate-100 dark:border-goldBrand/15 flex items-center gap-1.5">
-            <a href="${escapeHtml(proj.liveUrl)}" target="_blank" rel="noopener noreferrer" class="flex-1 text-center py-2 rounded-lg bg-emeraldBrand hover:bg-emeraldMid text-white font-bold text-[10px] sm:text-xs transition truncate px-1">View Project</a>
-            <button onclick="openProjectModal('${proj.id}')" aria-label="Details" class="w-8 h-8 rounded-lg bg-slate-100 dark:bg-emeraldDeep hover:bg-goldBrand/20 text-emeraldBrand dark:text-goldLight flex items-center justify-center shrink-0 text-xs"><i class="fa-solid fa-circle-info"></i></button>
+            <a href="${escapeHtml(proj.liveUrl)}" target="_blank" rel="noopener noreferrer" class="flex-1 text-center py-2 rounded-lg bg-emeraldBrand hover:bg-emeraldMid text-white font-bold text-[10px] sm:text-xs truncate px-1">View Project</a>
+            <button onclick="openProjectModal('${proj.id}')" aria-label="Details" class="w-8 h-8 rounded-lg bg-slate-100 dark:bg-emeraldDeep text-emeraldBrand dark:text-goldLight flex items-center justify-center shrink-0 text-xs"><i class="fa-solid fa-circle-info"></i></button>
           </div>
         </article>
-      `).join('');
+      `).join('') : `<div class="col-span-full text-center py-10 text-slate-500 font-bn">কোনো প্রজেক্ট পাওয়া যায়নি।</div>`;
     }
 
     function openProjectModal(id) {
@@ -787,13 +1019,12 @@
             <button onclick="closeModal('project-modal')" class="w-9 h-9 rounded-xl bg-slate-100 dark:bg-emeraldDeep flex items-center justify-center"><i class="fa-solid fa-xmark"></i></button>
           </div>
           <div class="mb-4">${renderProjectThumb(proj, true)}</div>
-          <p class="text-sm sm:text-base text-slate-600 dark:text-emerald-100/85 font-bn leading-relaxed mb-6">${escapeHtml(proj.description)}</p>
+          <p class="text-sm sm:text-base text-slate-600 dark:text-emerald-100/85 font-bn mb-6">${escapeHtml(proj.description)}</p>
           <div class="flex flex-wrap gap-3">
-            <a href="${escapeHtml(proj.liveUrl)}" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-xl bg-emeraldBrand text-white font-bold text-sm hover:bg-emeraldMid">Open Live Demo <i class="fa-solid fa-arrow-up-right-from-square ml-1"></i></a>
-            ${proj.githubUrl ? `<a href="${escapeHtml(proj.githubUrl)}" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-xl border border-goldBrand/40 font-bold text-sm"><i class="fa-brands fa-github mr-1"></i> Source Code</a>` : ''}
+            <a href="${escapeHtml(proj.liveUrl)}" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-xl bg-emeraldBrand text-white font-bold text-sm">Open Live Demo</a>
+            ${proj.githubUrl ? `<a href="${escapeHtml(proj.githubUrl)}" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-xl border border-goldBrand/40 font-bold text-sm">GitHub Repo</a>` : ''}
           </div>
-        </div>
-      `;
+        </div>`;
       openModal('project-modal');
     }
 
@@ -802,12 +1033,10 @@
       document.getElementById('blog-grid').innerHTML = published.map(b => `
         <article class="bg-white dark:bg-[#052e24] rounded-2xl overflow-hidden shadow-sm gold-border flex flex-col justify-between h-full">
           <div>
-            ${b.coverImage
-              ? `<img src="${escapeHtml(b.coverImage)}" alt="${escapeHtml(b.title)}" class="w-full h-40 object-cover" onerror="this.style.display='none'" />`
-              : `<div class="w-full h-36 bg-gradient-to-br from-emeraldBrand to-emeraldDeep flex items-center justify-center text-goldLight text-3xl"><i class="fa-solid fa-feather-pointed"></i></div>`}
+            ${b.coverImage ? `<img src="${escapeHtml(b.coverImage)}" alt="${escapeHtml(b.title)}" class="w-full h-40 object-cover" onerror="this.style.display='none'" />` : `<div class="w-full h-36 bg-gradient-to-br from-emeraldBrand to-emeraldDeep flex items-center justify-center text-goldLight text-3xl"><i class="fa-solid fa-feather-pointed"></i></div>`}
             <div class="p-5">
-              <div class="text-xs text-slate-500 dark:text-emerald-200/70 mb-2"><span class="px-2 py-0.5 rounded-full bg-goldBrand/20 text-emeraldBrand dark:text-goldLight font-bold">${escapeHtml(b.category)}</span> • ${escapeHtml(b.readingTime)}</div>
-              <h3 class="font-bold font-bn text-lg text-emeraldBrand dark:text-white leading-snug mb-2">${escapeHtml(b.title)}</h3>
+              <div class="text-xs text-slate-500 mb-2"><span class="px-2 py-0.5 rounded-full bg-goldBrand/20 text-emeraldBrand dark:text-goldLight font-bold">${escapeHtml(b.category)}</span> • ${escapeHtml(b.readingTime)}</div>
+              <h3 class="font-bold font-bn text-lg text-emeraldBrand dark:text-white mb-2">${escapeHtml(b.title)}</h3>
               <p class="text-sm font-bn text-slate-600 dark:text-emerald-100/80 line-clamp-2">${escapeHtml(b.metaDescription || b.content)}</p>
             </div>
           </div>
@@ -815,8 +1044,7 @@
             <span class="text-slate-500">${escapeHtml(b.publishDate)}</span>
             <button onclick="openBlogModal('${b.id}')" class="font-bold text-emeraldMid dark:text-goldLight hover:underline">Read Article →</button>
           </div>
-        </article>
-      `).join('');
+        </article>`).join('');
     }
 
     function openBlogModal(id) {
@@ -834,73 +1062,437 @@
           </div>
           ${b.coverImage ? `<img src="${escapeHtml(b.coverImage)}" alt="${escapeHtml(b.title)}" class="w-full max-h-64 object-cover rounded-2xl mb-5" />` : ''}
           <div class="font-bn text-slate-700 dark:text-emerald-50/90 text-base leading-relaxed whitespace-pre-line">${escapeHtml(b.content)}</div>
-        </div>
-      `;
+        </div>`;
       openModal('blog-modal');
     }
 
     function renderAchievements() {
-      document.getElementById('achievements-grid').innerHTML = siteData.achievements.map(a => `
-        <div class="bg-white dark:bg-[#052e24] rounded-2xl p-5 shadow-sm gold-border">
-          <div class="flex items-center justify-between mb-2">
-            <span class="w-9 h-9 rounded-xl bg-goldBrand/20 text-emeraldBrand dark:text-goldLight flex items-center justify-center"><i class="fa-solid fa-award"></i></span>
-            <span class="text-xs font-bold text-slate-500">${escapeHtml(a.date)}</span>
-          </div>
-          <h3 class="font-bold text-base text-emeraldBrand dark:text-white">${escapeHtml(a.title)}</h3>
-          <p class="font-bn text-sm text-slate-600 dark:text-emerald-100/80 mt-1">${escapeHtml(a.description)}</p>
-        </div>
-      `).join('');
+      document.getElementById('achievements-grid').innerHTML = siteData.achievements.map(a => `<div class="bg-white dark:bg-[#052e24] rounded-2xl p-5 shadow-sm gold-border"><div class="flex items-center justify-between mb-2"><span class="w-9 h-9 rounded-xl bg-goldBrand/20 text-emeraldBrand dark:text-goldLight flex items-center justify-center"><i class="fa-solid fa-award"></i></span><span class="text-xs font-bold text-slate-500">${escapeHtml(a.date)}</span></div><h3 class="font-bold text-base text-emeraldBrand dark:text-white">${escapeHtml(a.title)}</h3><p class="font-bn text-sm text-slate-600 dark:text-emerald-100/80 mt-1">${escapeHtml(a.description)}</p></div>`).join('');
     }
 
     function renderCertificates() {
-      document.getElementById('certificates-grid').innerHTML = siteData.certificates.map(c => `
-        <div class="bg-white dark:bg-[#052e24] rounded-2xl p-5 shadow-sm gold-border">
-          ${c.imageUrl ? `<img src="${escapeHtml(c.imageUrl)}" alt="${escapeHtml(c.title)}" class="w-full h-36 object-cover rounded-xl mb-3 cursor-pointer" onclick="openLightbox('${escapeHtml(c.imageUrl)}', '${escapeHtml(c.title)}')" />` : ''}
-          <h3 class="font-bold text-base text-emeraldBrand dark:text-white">${escapeHtml(c.title)}</h3>
-          <div class="text-xs text-slate-500 mt-1">${escapeHtml(c.issuer)} • ${escapeHtml(c.date)}</div>
-        </div>
-      `).join('');
+      document.getElementById('certificates-grid').innerHTML = siteData.certificates.map(c => `<div class="bg-white dark:bg-[#052e24] rounded-2xl p-5 shadow-sm gold-border">${c.imageUrl ? `<img src="${escapeHtml(c.imageUrl)}" alt="${escapeHtml(c.title)}" class="w-full h-36 object-cover rounded-xl mb-3 cursor-pointer" onclick="openLightbox('${escapeHtml(c.imageUrl)}', '${escapeHtml(c.title)}')" />` : ''}<h3 class="font-bold text-base text-emeraldBrand dark:text-white">${escapeHtml(c.title)}</h3><div class="text-xs text-slate-500 mt-1">${escapeHtml(c.issuer)} • ${escapeHtml(c.date)}</div></div>`).join('');
     }
 
     function renderGallery() {
-      document.getElementById('gallery-grid').innerHTML = siteData.gallery.map(g => `
-        <div class="group relative rounded-2xl overflow-hidden shadow-sm gold-border cursor-pointer bg-emeraldDeep" onclick="openLightbox('${escapeHtml(g.url)}', '${escapeHtml(g.caption)}')">
-          <img src="${escapeHtml(g.url)}" alt="${escapeHtml(g.caption)}" class="w-full h-40 sm:h-48 object-cover group-hover:scale-105 transition duration-300" />
-          <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 to-transparent p-2.5 text-white text-xs font-bn truncate">${escapeHtml(g.caption)}</div>
-        </div>
-      `).join('');
+      document.getElementById('gallery-grid').innerHTML = siteData.gallery.map(g => `<div class="group relative rounded-2xl overflow-hidden shadow-sm gold-border cursor-pointer bg-emeraldDeep" onclick="openLightbox('${escapeHtml(g.url)}', '${escapeHtml(g.caption)}')"><img src="${escapeHtml(g.url)}" alt="${escapeHtml(g.caption)}" class="w-full h-40 sm:h-48 object-cover group-hover:scale-105 transition duration-300" /><div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 to-transparent p-2.5 text-white text-xs font-bn truncate">${escapeHtml(g.caption)}</div></div>`).join('');
     }
 
     function renderSocials() {
-      document.getElementById('social-links-grid').innerHTML = siteData.profile.socials.map(s => `
-        <a href="${escapeHtml(s.url)}" target="_blank" rel="noopener noreferrer" class="flex items-center gap-3 p-3.5 rounded-2xl bg-emeraldDeep/70 border border-goldBrand/30 hover:bg-emeraldMid/50 transition text-sm font-semibold">
-          <i class="${escapeHtml(s.icon)} text-goldLight text-lg w-6 text-center"></i>
-          <span class="truncate">${escapeHtml(s.label)}</span>
-        </a>
-      `).join('');
+      document.getElementById('social-links-grid').innerHTML = siteData.profile.socials.map(s => `<a href="${escapeHtml(s.url)}" target="_blank" rel="noopener noreferrer" class="flex items-center gap-3 p-3.5 rounded-2xl bg-emeraldDeep/70 border border-goldBrand/30 hover:bg-emeraldMid/50 text-sm font-semibold"><i class="${escapeHtml(s.icon)} text-goldLight text-lg w-6 text-center"></i><span class="truncate">${escapeHtml(s.label)}</span></a>`).join('');
     }
 
-    function openLightbox(url, caption) {
-      document.getElementById('lightbox-img').src = url;
-      document.getElementById('lightbox-caption').textContent = caption;
-      openModal('lightbox-modal');
-    }
+    function openLightbox(url, caption) { document.getElementById('lightbox-img').src = url; document.getElementById('lightbox-caption').textContent = caption; openModal('lightbox-modal'); }
     function openModal(id) { const m = document.getElementById(id); m.classList.remove('hidden'); m.classList.add('flex'); }
     function closeModal(id) { const m = document.getElementById(id); m.classList.add('hidden'); m.classList.remove('flex'); }
 
-    window.addEventListener('DOMContentLoaded', () => {
+    function openAdminEntry() {
+      if (AuthModule.hasValidSession()) openAdminDashboard();
+      else {
+        document.getElementById('login-error-box').classList.add('hidden');
+        const ov = document.getElementById('admin-login-overlay');
+        ov.classList.remove('hidden'); ov.classList.add('flex');
+      }
+    }
+    function closeAdminLogin() { const ov = document.getElementById('admin-login-overlay'); ov.classList.add('hidden'); ov.classList.remove('flex'); }
+    function togglePasswordVisibility() {
+      const inp = document.getElementById('login-password');
+      const icon = document.getElementById('toggle-pw-icon');
+      inp.type = inp.type === 'password' ? 'text' : 'password';
+      icon.className = inp.type === 'password' ? 'fa-regular fa-eye' : 'fa-regular fa-eye-slash';
+    }
+    async function handleAdminLogin(e) {
+      e.preventDefault();
+      const u = document.getElementById('login-username').value;
+      const p = document.getElementById('login-password').value;
+      const res = await AuthModule.verifyLogin(u, p);
+      if (!res.ok) {
+        document.getElementById('login-error-text').textContent = res.error;
+        document.getElementById('login-error-box').classList.remove('hidden');
+        return;
+      }
+      document.getElementById('login-password').value = '';
+      closeAdminLogin();
+      showToast('Signed in (Local Demo Mode).');
+      openAdminDashboard();
+    }
+    function handleAdminLogout() {
+      AuthModule.logout();
+      document.getElementById('admin-dashboard-overlay').classList.add('hidden');
+      document.body.classList.remove('overflow-hidden');
+      showToast('Logged out safely.');
+    }
+
+    function openAdminDashboard() {
+      if (!AuthModule.hasValidSession()) { openAdminEntry(); return; }
+      document.getElementById('admin-dashboard-overlay').classList.remove('hidden');
+      document.body.classList.add('overflow-hidden');
+      renderAdminSidebar();
+      setAdminTab(currentAdminTab);
+    }
+    function viewLiveSiteFromAdmin() {
+      document.getElementById('admin-dashboard-overlay').classList.add('hidden');
+      document.body.classList.remove('overflow-hidden');
+      renderAll();
+    }
+    function toggleAdminSidebar(open) {
+      const sb = document.getElementById('admin-sidebar');
+      const bd = document.getElementById('admin-sidebar-backdrop');
+      sb.classList.toggle('-translate-x-full', !open);
+      bd.classList.toggle('hidden', !open);
+    }
+    function toggleGroup(title) {
+      if (collapsedGroups.has(title)) collapsedGroups.delete(title);
+      else collapsedGroups.add(title);
+      renderAdminSidebar();
+    }
+    function renderAdminSidebar() {
+      document.getElementById('admin-sidebar-nav').innerHTML = ADMIN_GROUPS.map(grp => {
+        const isCollapsed = collapsedGroups.has(grp.title);
+        return `
+          <div class="mb-2">
+            <button onclick="toggleGroup('${grp.title}')" class="w-full px-3 py-1.5 flex items-center justify-between text-[10px] font-extrabold tracking-wider text-goldLight/80 uppercase">
+              <span>${grp.title}</span>
+              <i class="fa-solid ${isCollapsed ? 'fa-chevron-right' : 'fa-chevron-down'}"></i>
+            </button>
+            <div class="${isCollapsed ? 'hidden' : 'space-y-0.5 mt-1'}">
+              ${grp.items.map(item => `
+                <button onclick="${item.id === 'logout' ? 'handleAdminLogout()' : `setAdminTab('${item.id}')`}" class="w-full px-3 py-2 rounded-xl flex items-center gap-2.5 text-left ${item.id === currentAdminTab ? 'bg-goldBrand text-emeraldDeep font-bold' : item.id === 'logout' ? 'text-red-300 hover:bg-red-900/40' : 'text-emerald-100/85 hover:bg-white/10'}">
+                  <i class="${item.icon} w-4 text-center"></i>
+                  <span>${item.label}</span>
+                </button>`).join('')}
+            </div>
+          </div>`;
+      }).join('');
+    }
+    function setAdminTab(tab) {
+      currentAdminTab = tab;
+      editingProjectIdx = null;
+      editingBlogIdx = null;
+      toggleAdminSidebar(false);
+      renderAdminSidebar();
+      const found = ADMIN_GROUPS.flatMap(g => g.items).find(i => i.id === tab);
+      document.getElementById('admin-page-title').textContent = found ? found.label : 'Dashboard';
+      renderAdminTabContent();
+    }
+
+    function renderAdminTabContent() {
+      const el = document.getElementById('admin-main-content');
+      const totalProj = siteData.projects.length;
+      const pubProj = siteData.projects.filter(p => p.status !== 'Draft').length;
+      const draftProj = siteData.projects.filter(p => p.status === 'Draft').length;
+      const totalBlogs = siteData.blogs.length;
+      const totalCerts = siteData.certificates.length;
+      const totalAch = siteData.achievements.length;
+      const totalGal = siteData.gallery.length;
+      const totalContent = totalProj + totalBlogs + totalCerts + totalAch + totalGal;
+
+      if (currentAdminTab === 'dashboard') {
+        el.innerHTML = `
+          <div class="bg-gradient-to-r from-emeraldBrand to-emeraldDeep text-white rounded-3xl p-6 mb-6 border border-goldBrand/30 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <h2 class="text-2xl font-extrabold text-goldLight">Welcome Back, Salman!</h2>
+              <p class="text-xs sm:text-sm text-emerald-100/85 mt-1">Manage your personal portfolio, digital projects, content, and website settings from one place.</p>
+            </div>
+            <div class="flex flex-wrap gap-2">
+              <button onclick="setAdminTab('projects')" class="px-3.5 py-2 rounded-xl bg-goldBrand text-emeraldDeep font-bold text-xs">+ Add New Project</button>
+              <button onclick="setAdminTab('blogs')" class="px-3.5 py-2 rounded-xl bg-white/15 font-bold text-xs">Write New Blog</button>
+              <button onclick="setAdminTab('certificates')" class="px-3.5 py-2 rounded-xl bg-white/15 font-bold text-xs">Upload Certificate</button>
+              <button onclick="setAdminTab('profile')" class="px-3.5 py-2 rounded-xl bg-white/15 font-bold text-xs">Update Profile</button>
+              <button onclick="setAdminTab('gallery')" class="px-3.5 py-2 rounded-xl bg-white/15 font-bold text-xs">Manage Gallery</button>
+              <button onclick="setAdminTab('settings')" class="px-3.5 py-2 rounded-xl bg-white/15 font-bold text-xs">Website Settings</button>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3.5 mb-6">
+            ${[
+              ['Total Projects', totalProj], ['Published Projects', pubProj], ['Draft Projects', draftProj], ['Blog Posts', totalBlogs],
+              ['Certificates', totalCerts], ['Achievements', totalAch], ['Gallery Images', totalGal], ['Total Content Items', totalContent]
+            ].map(([lbl, val]) => `<div class="bg-white dark:bg-[#052e24] p-4 rounded-2xl gold-border"><div class="text-xs text-slate-500 dark:text-emerald-200/70">${lbl}</div><div class="text-2xl font-extrabold text-emeraldBrand dark:text-goldLight mt-1">${val}</div></div>`).join('')}
+          </div>
+
+          <div class="bg-white dark:bg-[#052e24] p-5 rounded-2xl gold-border">
+            <h3 class="font-bold text-sm text-emeraldBrand dark:text-goldLight mb-3">Recent Activities</h3>
+            <ul class="space-y-2 text-xs sm:text-sm">
+              ${(siteData.activities || []).map(a => `<li class="flex justify-between gap-3 p-2.5 rounded-xl bg-slate-50 dark:bg-emeraldDeep/70"><span>${escapeHtml(a.text)}</span><span class="text-slate-400 shrink-0">${escapeHtml(a.time)}</span></li>`).join('')}
+            </ul>
+          </div>`;
+      } else if (currentAdminTab === 'projects') {
+        const ep = editingProjectIdx !== null ? siteData.projects[editingProjectIdx] : null;
+        el.innerHTML = `
+          <form onsubmit="saveProjectForm(event)" class="bg-white dark:bg-[#052e24] p-5 rounded-2xl gold-border mb-6 space-y-3">
+            <div class="font-bold text-sm text-emeraldBrand dark:text-goldLight">${ep ? 'Edit Project' : '+ Add New Project'}</div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+              <input id="np-name" required value="${escapeHtml(ep?.name || '')}" placeholder="Project Name" class="px-3 py-2 rounded-xl bg-slate-50 dark:bg-emeraldDeep border text-sm" />
+              <input id="np-live" required type="url" value="${escapeHtml(ep?.liveUrl || '')}" placeholder="Live Demo URL" class="px-3 py-2 rounded-xl bg-slate-50 dark:bg-emeraldDeep border text-sm" />
+              <input id="np-gh" value="${escapeHtml(ep?.githubUrl || '')}" placeholder="GitHub Repo URL (optional)" class="px-3 py-2 rounded-xl bg-slate-50 dark:bg-emeraldDeep border text-sm" />
+              <select id="np-cat" class="px-3 py-2 rounded-xl bg-slate-50 dark:bg-emeraldDeep border text-sm">${CATEGORIES.filter(c => c !== 'All').map(c => `<option ${ep?.category === c ? 'selected' : ''}>${c}</option>`).join('')}</select>
+              <input id="np-ver" value="${escapeHtml(ep?.version || 'V1')}" placeholder="Version" class="px-3 py-2 rounded-xl bg-slate-50 dark:bg-emeraldDeep border text-sm" />
+              <select id="np-status" class="px-3 py-2 rounded-xl bg-slate-50 dark:bg-emeraldDeep border text-sm">${['Live', 'Beta', 'Archived', 'Draft'].map(s => `<option ${ep?.status === s ? 'selected' : ''}>${s}</option>`).join('')}</select>
+              <input id="np-thumb" value="${escapeHtml(ep?.thumbnail || '')}" placeholder="Thumbnail URL" class="sm:col-span-2 lg:col-span-3 px-3 py-2 rounded-xl bg-slate-50 dark:bg-emeraldDeep border text-sm" />
+            </div>
+            <textarea id="np-desc" rows="2" placeholder="Description..." class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-emeraldDeep border text-sm">${escapeHtml(ep?.description || '')}</textarea>
+            <div class="flex flex-wrap items-center gap-4 text-xs font-semibold">
+              <label class="flex items-center gap-1.5"><input id="np-feat" type="checkbox" ${ep?.featured ? 'checked' : ''} /> Featured</label>
+              <label class="flex items-center gap-1.5"><input id="np-latest" type="checkbox" ${ep ? (ep.latest ? 'checked' : '') : 'checked'} /> Latest</label>
+              ${ep ? `<button type="button" onclick="editingProjectIdx=null;renderAdminTabContent()" class="px-4 py-2 rounded-xl bg-slate-200 dark:bg-emeraldDeep">Cancel</button>` : ''}
+              <button type="submit" class="ml-auto px-5 py-2 rounded-xl bg-emeraldBrand text-white font-bold text-sm">${ep ? 'Update Project' : 'Save Project'}</button>
+            </div>
+          </form>
+          <div class="space-y-2">
+            ${siteData.projects.map((p, i) => `
+              <div class="bg-white dark:bg-[#052e24] p-3.5 rounded-2xl gold-border flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                <div class="min-w-0">
+                  <div class="font-bold text-sm truncate">${escapeHtml(p.name)} <span class="text-xs text-slate-400">(${escapeHtml(p.version)} • ${escapeHtml(p.status)})</span></div>
+                  <div class="text-xs text-slate-500 truncate">${escapeHtml(p.category)} • ${escapeHtml(p.liveUrl)}</div>
+                </div>
+                <div class="flex flex-wrap gap-1.5 shrink-0 text-xs font-bold">
+                  <button onclick="editingProjectIdx=${i};renderAdminTabContent()" class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-emeraldDeep">Edit</button>
+                  <button onclick="duplicateProject(${i})" class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-emeraldDeep">Duplicate</button>
+                  <button onclick="toggleProjectPublish(${i})" class="px-2.5 py-1 rounded-lg bg-emerald-100 text-emerald-900">${p.status === 'Draft' ? 'Publish' : 'Draft'}</button>
+                  <button onclick="toggleProjectFeature(${i})" class="px-2.5 py-1 rounded-lg ${p.featured ? 'bg-goldBrand text-emeraldDeep' : 'bg-slate-100 dark:bg-emeraldDeep'}">★</button>
+                  <button onclick="deleteProjectConfirm(${i})" class="px-2.5 py-1 rounded-lg bg-red-100 text-red-700">Delete</button>
+                </div>
+              </div>`).join('')}
+          </div>`;
+      } else if (currentAdminTab === 'blogs') {
+        const eb = editingBlogIdx !== null ? siteData.blogs[editingBlogIdx] : null;
+        el.innerHTML = `
+          <form onsubmit="saveBlogForm(event)" class="bg-white dark:bg-[#052e24] p-5 rounded-2xl gold-border mb-6 space-y-3">
+            <div class="font-bold text-sm text-emeraldBrand dark:text-goldLight">${eb ? 'Edit Blog Post' : '+ Write New Blog Post'}</div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <input id="nb-title" required value="${escapeHtml(eb?.title || '')}" placeholder="Blog Title" class="px-3 py-2 rounded-xl bg-slate-50 dark:bg-emeraldDeep border text-sm" />
+              <input id="nb-cat" value="${escapeHtml(eb?.category || 'Announcement')}" placeholder="Category" class="px-3 py-2 rounded-xl bg-slate-50 dark:bg-emeraldDeep border text-sm" />
+              <input id="nb-seo" value="${escapeHtml(eb?.seoTitle || '')}" placeholder="SEO Title" class="px-3 py-2 rounded-xl bg-slate-50 dark:bg-emeraldDeep border text-sm" />
+              <input id="nb-time" value="${escapeHtml(eb?.readingTime || '3 min read')}" placeholder="Reading Time" class="px-3 py-2 rounded-xl bg-slate-50 dark:bg-emeraldDeep border text-sm" />
+              <input id="nb-cover" value="${escapeHtml(eb?.coverImage || '')}" placeholder="Cover Image URL" class="px-3 py-2 rounded-xl bg-slate-50 dark:bg-emeraldDeep border text-sm" />
+              <select id="nb-status" class="px-3 py-2 rounded-xl bg-slate-50 dark:bg-emeraldDeep border text-sm"><option ${eb?.status === 'Published' ? 'selected' : ''}>Published</option><option ${eb?.status === 'Draft' ? 'selected' : ''}>Draft</option></select>
+            </div>
+            <input id="nb-meta" value="${escapeHtml(eb?.metaDescription || '')}" placeholder="Meta Description" class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-emeraldDeep border text-sm" />
+            <textarea id="nb-content" rows="4" required placeholder="Article content..." class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-emeraldDeep border text-sm font-bn">${escapeHtml(eb?.content || '')}</textarea>
+            <div class="flex gap-2">
+              <button type="submit" class="px-5 py-2 rounded-xl bg-emeraldBrand text-white font-bold text-sm">${eb ? 'Update Blog' : 'Save Blog'}</button>
+              ${eb ? `<button type="button" onclick="editingBlogIdx=null;renderAdminTabContent()" class="px-4 py-2 rounded-xl bg-slate-200 dark:bg-emeraldDeep text-sm">Cancel</button>` : ''}
+            </div>
+          </form>
+          <div class="space-y-2">
+            ${siteData.blogs.map((b, i) => `
+              <div class="bg-white dark:bg-[#052e24] p-3.5 rounded-2xl gold-border flex items-center justify-between gap-2">
+                <div class="min-w-0"><div class="font-bold font-bn text-sm truncate">${escapeHtml(b.title)}</div><div class="text-xs text-slate-500">${escapeHtml(b.status)} • ${escapeHtml(b.publishDate)} • ${escapeHtml(b.readingTime)}</div></div>
+                <div class="flex gap-1.5 shrink-0 text-xs font-bold">
+                  <button onclick="editingBlogIdx=${i};renderAdminTabContent()" class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-emeraldDeep">Edit</button>
+                  <button onclick="deleteBlogConfirm(${i})" class="px-2.5 py-1 rounded-lg bg-red-100 text-red-700">Delete</button>
+                </div>
+              </div>`).join('')}
+          </div>`;
+      } else if (currentAdminTab === 'profile') {
+        const p = siteData.profile;
+        el.innerHTML = `
+          <form onsubmit="saveProfileForm(event)" class="bg-white dark:bg-[#052e24] p-6 rounded-2xl gold-border space-y-4">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <input id="pf-en" value="${escapeHtml(p.nameEn)}" placeholder="Name (EN)" class="px-3 py-2 rounded-xl bg-slate-50 dark:bg-emeraldDeep border text-sm" />
+              <input id="pf-bn" value="${escapeHtml(p.nameBn)}" placeholder="Name (BN)" class="px-3 py-2 rounded-xl bg-slate-50 dark:bg-emeraldDeep border text-sm font-bn" />
+              <input id="pf-tag" value="${escapeHtml(p.tagline)}" placeholder="Tagline" class="sm:col-span-2 px-3 py-2 rounded-xl bg-slate-50 dark:bg-emeraldDeep border text-sm" />
+              <input id="pf-role" value="${escapeHtml(p.role)}" placeholder="Role" class="sm:col-span-2 px-3 py-2 rounded-xl bg-slate-50 dark:bg-emeraldDeep border text-sm" />
+            </div>
+            <textarea id="pf-bio" rows="4" class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-emeraldDeep border text-sm">${escapeHtml(p.bio)}</textarea>
+            <input id="pf-int" value="${escapeHtml((p.interests || []).join(', '))}" placeholder="Interests (comma separated)" class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-emeraldDeep border text-sm" />
+            <textarea id="pf-exp" rows="3" placeholder="Experience (one per line)" class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-emeraldDeep border text-sm">${escapeHtml((p.experience || []).join('\n'))}</textarea>
+            <button type="submit" class="px-6 py-2.5 rounded-xl bg-goldBrand text-emeraldDeep font-bold text-sm">Save Profile</button>
+          </form>`;
+      } else if (currentAdminTab === 'contact_admin') {
+        el.innerHTML = `
+          <form onsubmit="saveContactForm(event)" class="bg-white dark:bg-[#052e24] p-6 rounded-2xl gold-border space-y-4">
+            <input id="ct-email" type="email" value="${escapeHtml(siteData.profile.email)}" class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-emeraldDeep border text-sm" />
+            <input id="ct-loc" value="${escapeHtml(siteData.profile.location)}" class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-emeraldDeep border text-sm" />
+            <button type="submit" class="px-6 py-2.5 rounded-xl bg-goldBrand text-emeraldDeep font-bold text-sm">Save Contact Info</button>
+          </form>`;
+      } else if (currentAdminTab === 'education') {
+        el.innerHTML = `
+          <form onsubmit="addEducation(event)" class="bg-white dark:bg-[#052e24] p-5 rounded-2xl gold-border mb-4 grid grid-cols-1 sm:grid-cols-3 gap-3">
+            <input id="ed-inst" required placeholder="Institution" class="px-3 py-2 rounded-xl bg-slate-50 dark:bg-emeraldDeep border text-sm" />
+            <input id="ed-deg" required placeholder="Degree / Qualification" class="px-3 py-2 rounded-xl bg-slate-50 dark:bg-emeraldDeep border text-sm" />
+            <button class="px-4 py-2 rounded-xl bg-emeraldBrand text-white font-bold text-sm">Add</button>
+          </form>
+          <div class="space-y-2">${siteData.education.map((e, i) => `<div class="bg-white dark:bg-[#052e24] p-3.5 rounded-2xl gold-border flex justify-between"><div><strong>${escapeHtml(e.institution)}</strong> — ${escapeHtml(e.degree)}</div><button onclick="siteData.education.splice(${i},1);saveData('Removed education');renderAdminTabContent()" class="text-red-600 text-xs font-bold">Delete</button></div>`).join('')}</div>`;
+      } else if (currentAdminTab === 'skills') {
+        el.innerHTML = `<form onsubmit="addSkill(event)" class="bg-white dark:bg-[#052e24] p-5 rounded-2xl gold-border mb-4 grid grid-cols-1 sm:grid-cols-3 gap-3"><input id="sk-name" required placeholder="Skill" class="px-3 py-2 rounded-xl bg-slate-50 dark:bg-emeraldDeep border text-sm" /><input id="sk-cat" placeholder="Category" class="px-3 py-2 rounded-xl bg-slate-50 dark:bg-emeraldDeep border text-sm" /><button class="px-4 py-2 rounded-xl bg-emeraldBrand text-white font-bold text-sm">Add</button></form><div class="grid grid-cols-1 sm:grid-cols-2 gap-2">${siteData.skills.map((s, i) => `<div class="bg-white dark:bg-[#052e24] p-3 rounded-2xl gold-border flex justify-between"><span>${escapeHtml(s.name)}</span><button onclick="siteData.skills.splice(${i},1);saveData('Removed skill');renderAdminTabContent()" class="text-red-600 text-xs font-bold">Delete</button></div>`).join('')}</div>`;
+      } else if (currentAdminTab === 'certificates') {
+        el.innerHTML = `<form onsubmit="addCert(event)" class="bg-white dark:bg-[#052e24] p-5 rounded-2xl gold-border mb-4 grid grid-cols-1 sm:grid-cols-3 gap-3"><input id="nc-title" required placeholder="Title" class="px-3 py-2 rounded-xl bg-slate-50 dark:bg-emeraldDeep border text-sm" /><input id="nc-issuer" required placeholder="Issuer" class="px-3 py-2 rounded-xl bg-slate-50 dark:bg-emeraldDeep border text-sm" /><button class="px-4 py-2 rounded-xl bg-emeraldBrand text-white font-bold text-sm">Add</button></form><div class="space-y-2">${siteData.certificates.map((c, i) => `<div class="bg-white dark:bg-[#052e24] p-3 rounded-2xl gold-border flex justify-between"><span>${escapeHtml(c.title)} (${escapeHtml(c.issuer)})</span><button onclick="siteData.certificates.splice(${i},1);saveData('Removed certificate');renderAdminTabContent()" class="text-red-600 text-xs font-bold">Delete</button></div>`).join('')}</div>`;
+      } else if (currentAdminTab === 'achievements') {
+        el.innerHTML = `<form onsubmit="addAch(event)" class="bg-white dark:bg-[#052e24] p-5 rounded-2xl gold-border mb-4 grid grid-cols-1 sm:grid-cols-3 gap-3"><input id="na-title" required placeholder="Title" class="px-3 py-2 rounded-xl bg-slate-50 dark:bg-emeraldDeep border text-sm" /><input id="na-desc" placeholder="Description" class="px-3 py-2 rounded-xl bg-slate-50 dark:bg-emeraldDeep border text-sm" /><button class="px-4 py-2 rounded-xl bg-emeraldBrand text-white font-bold text-sm">Add</button></form><div class="space-y-2">${siteData.achievements.map((a, i) => `<div class="bg-white dark:bg-[#052e24] p-3 rounded-2xl gold-border flex justify-between"><span>${escapeHtml(a.title)}</span><button onclick="siteData.achievements.splice(${i},1);saveData('Removed achievement');renderAdminTabContent()" class="text-red-600 text-xs font-bold">Delete</button></div>`).join('')}</div>`;
+      } else if (currentAdminTab === 'gallery' || currentAdminTab === 'media') {
+        el.innerHTML = `<form onsubmit="addGallery(event)" class="bg-white dark:bg-[#052e24] p-5 rounded-2xl gold-border mb-4 grid grid-cols-1 sm:grid-cols-3 gap-3"><input id="ng-cap" required placeholder="Caption" class="px-3 py-2 rounded-xl bg-slate-50 dark:bg-emeraldDeep border text-sm" /><input id="ng-url" required type="url" placeholder="Image URL" class="px-3 py-2 rounded-xl bg-slate-50 dark:bg-emeraldDeep border text-sm" /><button class="px-4 py-2 rounded-xl bg-emeraldBrand text-white font-bold text-sm">Add</button></form><div class="grid grid-cols-2 sm:grid-cols-4 gap-3">${siteData.gallery.map((g, i) => `<div class="bg-white dark:bg-[#052e24] rounded-2xl overflow-hidden gold-border"><img src="${escapeHtml(g.url)}" class="w-full h-24 object-cover" /><div class="p-2 flex justify-between text-xs"><span class="truncate">${escapeHtml(g.caption)}</span><button onclick="siteData.gallery.splice(${i},1);saveData('Removed media');renderAdminTabContent()" class="text-red-600 font-bold">✕</button></div></div>`).join('')}</div>`;
+      } else if (currentAdminTab === 'socials') {
+        el.innerHTML = `<form onsubmit="addSocial(event)" class="bg-white dark:bg-[#052e24] p-5 rounded-2xl gold-border mb-4 grid grid-cols-1 sm:grid-cols-3 gap-3"><input id="ns-lbl" required placeholder="Label" class="px-3 py-2 rounded-xl bg-slate-50 dark:bg-emeraldDeep border text-sm" /><input id="ns-url" required placeholder="URL" class="px-3 py-2 rounded-xl bg-slate-50 dark:bg-emeraldDeep border text-sm" /><button class="px-4 py-2 rounded-xl bg-emeraldBrand text-white font-bold text-sm">Add</button></form><div class="space-y-2">${siteData.profile.socials.map((s, i) => `<div class="bg-white dark:bg-[#052e24] p-3 rounded-2xl gold-border flex justify-between"><span class="truncate">${escapeHtml(s.label)} — ${escapeHtml(s.url)}</span><button onclick="siteData.profile.socials.splice(${i},1);saveData('Removed social');renderAdminTabContent()" class="text-red-600 text-xs font-bold">Delete</button></div>`).join('')}</div>`;
+      } else if (currentAdminTab === 'settings') {
+        el.innerHTML = `<form onsubmit="saveBranding(event)" class="bg-white dark:bg-[#052e24] p-6 rounded-2xl gold-border space-y-4"><input id="ws-name" value="${escapeHtml(siteData.profile.siteName)}" class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-emeraldDeep border text-sm" /><input id="ws-logo" value="${escapeHtml(siteData.profile.logoUrl)}" class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-emeraldDeep border text-sm" /><button class="px-5 py-2.5 rounded-xl bg-goldBrand text-emeraldDeep font-bold text-sm">Save Settings</button></form>`;
+      } else if (currentAdminTab === 'seo') {
+        const s = siteData.seo;
+        el.innerHTML = `<form onsubmit="saveSeo(event)" class="bg-white dark:bg-[#052e24] p-6 rounded-2xl gold-border space-y-3"><input id="seo-t" value="${escapeHtml(s.metaTitle)}" class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-emeraldDeep border text-sm" /><textarea id="seo-d" rows="3" class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-emeraldDeep border text-sm">${escapeHtml(s.metaDescription)}</textarea><input id="seo-c" value="${escapeHtml(s.canonicalUrl)}" class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-emeraldDeep border text-sm" /><input id="seo-r" value="${escapeHtml(s.robots)}" class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-emeraldDeep border text-sm" /><button class="px-5 py-2.5 rounded-xl bg-goldBrand text-emeraldDeep font-bold text-sm">Save SEO</button></form>`;
+      } else if (currentAdminTab === 'appearance') {
+        el.innerHTML = `<div class="bg-white dark:bg-[#052e24] p-6 rounded-2xl gold-border space-y-4"><p class="text-sm">Current theme: <strong>${document.documentElement.classList.contains('dark') ? 'Dark Mode' : 'Light Mode'}</strong></p><button onclick="document.getElementById('theme-toggle').click();renderAdminTabContent()" class="px-5 py-2.5 rounded-xl bg-emeraldBrand text-white font-bold text-sm">Toggle Light / Dark Mode</button></div>`;
+      } else if (currentAdminTab === 'backup') {
+        el.innerHTML = `
+          <div class="bg-white dark:bg-[#052e24] p-6 rounded-2xl gold-border space-y-4">
+            <p class="text-xs sm:text-sm text-slate-600 dark:text-emerald-100/80">localStorage data belongs to this browser/device only and does not sync automatically across devices. Export JSON backups regularly.</p>
+            <div class="flex flex-wrap gap-3">
+              <button onclick="exportJsonBackup()" class="px-4 py-2.5 rounded-xl bg-emeraldBrand text-white font-bold text-xs">Export JSON Backup</button>
+              <label class="px-4 py-2.5 rounded-xl bg-slate-200 dark:bg-emeraldDeep font-bold text-xs cursor-pointer">Import JSON Backup<input type="file" accept="application/json" onchange="importJsonBackup(event)" class="hidden" /></label>
+              <button onclick="resetDefaultsConfirm()" class="px-4 py-2.5 rounded-xl bg-red-600 text-white font-bold text-xs ml-auto">Reset to Defaults</button>
+            </div>
+          </div>`;
+      } else if (currentAdminTab === 'security') {
+        const sb = AuthModule.getSupabaseGuide();
+        el.innerHTML = `
+          <div class="space-y-6">
+            <form onsubmit="handleChangePassword(event)" class="bg-white dark:bg-[#052e24] p-6 rounded-2xl gold-border space-y-3">
+              <h3 class="font-bold text-sm text-emeraldBrand dark:text-goldLight">Change Admin Password (Local Demo Mode)</h3>
+              <input id="cp-cur" type="password" required placeholder="Current Password" class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-emeraldDeep border text-sm" />
+              <input id="cp-new" type="password" required minlength="10" placeholder="New Password (min 10 chars)" class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-emeraldDeep border text-sm" />
+              <button class="px-5 py-2.5 rounded-xl bg-goldBrand text-emeraldDeep font-bold text-sm">Update Password</button>
+            </form>
+            <div class="bg-white dark:bg-[#052e24] p-6 rounded-2xl gold-border space-y-2 text-xs sm:text-sm">
+              <div class="font-bold text-emeraldBrand dark:text-goldLight">Future Supabase Auth Integration — Status: ${sb.status}</div>
+              <ol class="list-decimal pl-5 space-y-1 text-slate-600 dark:text-emerald-100/80">${sb.steps.map(s => `<li>${escapeHtml(s)}</li>`).join('')}</ol>
+            </div>
+          </div>`;
+      }
+    }
+
+    function saveProjectForm(e) {
+      e.preventDefault();
+      const item = {
+        id: editingProjectIdx !== null ? siteData.projects[editingProjectIdx].id : 'p' + Date.now(),
+        name: document.getElementById('np-name').value.trim(),
+        liveUrl: document.getElementById('np-live').value.trim(),
+        githubUrl: document.getElementById('np-gh').value.trim(),
+        category: document.getElementById('np-cat').value,
+        version: document.getElementById('np-ver').value.trim() || 'V1',
+        status: document.getElementById('np-status').value,
+        thumbnail: document.getElementById('np-thumb').value.trim(),
+        description: document.getElementById('np-desc').value.trim(),
+        featured: document.getElementById('np-feat').checked,
+        latest: document.getElementById('np-latest').checked
+      };
+      if (editingProjectIdx !== null) { siteData.projects[editingProjectIdx] = item; saveData(`Updated project: ${item.name}`); }
+      else { siteData.projects.unshift(item); saveData(`Added project: ${item.name}`); }
+      editingProjectIdx = null; showToast('Project saved!'); renderAdminTabContent();
+    }
+    function duplicateProject(i) { const copy = { ...siteData.projects[i], id: 'p' + Date.now(), name: siteData.projects[i].name + ' (Copy)' }; siteData.projects.splice(i + 1, 0, copy); saveData(`Duplicated ${siteData.projects[i].name}`); showToast('Duplicated!'); renderAdminTabContent(); }
+    function toggleProjectPublish(i) { siteData.projects[i].status = siteData.projects[i].status === 'Draft' ? 'Live' : 'Draft'; saveData(`Changed status for ${siteData.projects[i].name}`); renderAdminTabContent(); }
+    function toggleProjectFeature(i) { siteData.projects[i].featured = !siteData.projects[i].featured; saveData(`Toggled feature for ${siteData.projects[i].name}`); renderAdminTabContent(); }
+    async function deleteProjectConfirm(i) { if (!await confirmAction(`Delete "${siteData.projects[i].name}"?`)) return; siteData.projects.splice(i, 1); saveData('Deleted a project'); showToast('Project deleted.'); renderAdminTabContent(); }
+
+    function saveBlogForm(e) {
+      e.preventDefault();
+      const title = document.getElementById('nb-title').value.trim();
+      const content = document.getElementById('nb-content').value.trim();
+      const item = {
+        id: editingBlogIdx !== null ? siteData.blogs[editingBlogIdx].id : 'b' + Date.now(),
+        title, slug: title.toLowerCase().replace(/[^a-z0-9]+/g, '-'),
+        author: siteData.profile.nameEn,
+        category: document.getElementById('nb-cat').value.trim() || 'Article',
+        seoTitle: document.getElementById('nb-seo').value.trim() || title,
+        readingTime: document.getElementById('nb-time').value.trim() || '3 min read',
+        coverImage: document.getElementById('nb-cover').value.trim(),
+        status: document.getElementById('nb-status').value,
+        metaDescription: document.getElementById('nb-meta').value.trim() || content.slice(0, 120),
+        publishDate: editingBlogIdx !== null ? siteData.blogs[editingBlogIdx].publishDate : new Date().toISOString().slice(0, 10),
+        content
+      };
+      if (editingBlogIdx !== null) { siteData.blogs[editingBlogIdx] = item; saveData(`Updated blog: ${title}`); }
+      else { siteData.blogs.unshift(item); saveData(`Published blog: ${title}`); }
+      editingBlogIdx = null; showToast('Blog saved!'); renderAdminTabContent();
+    }
+    async function deleteBlogConfirm(i) { if (!await confirmAction(`Delete blog "${siteData.blogs[i].title}"?`)) return; siteData.blogs.splice(i, 1); saveData('Deleted a blog post'); showToast('Blog deleted.'); renderAdminTabContent(); }
+
+    function saveProfileForm(e) {
+      e.preventDefault();
+      siteData.profile.nameEn = document.getElementById('pf-en').value.trim();
+      siteData.profile.nameBn = document.getElementById('pf-bn').value.trim();
+      siteData.profile.tagline = document.getElementById('pf-tag').value.trim();
+      siteData.profile.role = document.getElementById('pf-role').value.trim();
+      siteData.profile.bio = document.getElementById('pf-bio').value.trim();
+      siteData.profile.interests = document.getElementById('pf-int').value.split(',').map(s => s.trim()).filter(Boolean);
+      siteData.profile.experience = document.getElementById('pf-exp').value.split('\n').map(s => s.trim()).filter(Boolean);
+      saveData('Updated profile details'); showToast('Profile saved!');
+    }
+    function saveContactForm(e) { e.preventDefault(); siteData.profile.email = document.getElementById('ct-email').value.trim(); siteData.profile.location = document.getElementById('ct-loc').value.trim(); saveData('Updated contact info'); showToast('Contact saved!'); }
+    function addEducation(e) { e.preventDefault(); siteData.education.unshift({ institution: document.getElementById('ed-inst').value.trim(), degree: document.getElementById('ed-deg').value.trim(), batch: 'UPDATED', details: '' }); saveData('Added education'); renderAdminTabContent(); }
+    function addSkill(e) { e.preventDefault(); siteData.skills.push({ name: document.getElementById('sk-name').value.trim(), category: document.getElementById('sk-cat').value.trim() || 'Skill', icon: 'fa-solid fa-star' }); saveData('Added skill'); renderAdminTabContent(); }
+    function addCert(e) { e.preventDefault(); siteData.certificates.unshift({ id: 'c' + Date.now(), title: document.getElementById('nc-title').value.trim(), issuer: document.getElementById('nc-issuer').value.trim(), date: '2026', imageUrl: '' }); saveData('Added certificate'); renderAdminTabContent(); }
+    function addAch(e) { e.preventDefault(); siteData.achievements.unshift({ id: 'a' + Date.now(), title: document.getElementById('na-title').value.trim(), date: '2026', description: document.getElementById('na-desc').value.trim() }); saveData('Added achievement'); renderAdminTabContent(); }
+    function addGallery(e) { e.preventDefault(); siteData.gallery.unshift({ id: 'g' + Date.now(), caption: document.getElementById('ng-cap').value.trim(), url: document.getElementById('ng-url').value.trim() }); saveData('Added media'); renderAdminTabContent(); }
+    function addSocial(e) { e.preventDefault(); siteData.profile.socials.push({ label: document.getElementById('ns-lbl').value.trim(), url: document.getElementById('ns-url').value.trim(), icon: 'fa-solid fa-link' }); saveData('Added social link'); renderAdminTabContent(); }
+    function saveBranding(e) { e.preventDefault(); siteData.profile.siteName = document.getElementById('ws-name').value.trim(); siteData.profile.logoUrl = document.getElementById('ws-logo').value.trim(); saveData('Updated branding'); showToast('Branding saved!'); }
+    function saveSeo(e) { e.preventDefault(); siteData.seo = { metaTitle: document.getElementById('seo-t').value.trim(), metaDescription: document.getElementById('seo-d').value.trim(), canonicalUrl: document.getElementById('seo-c').value.trim(), robots: document.getElementById('seo-r').value.trim() }; saveData('Updated SEO settings'); showToast('SEO saved!'); }
+
+    function exportJsonBackup() {
+      const blob = new Blob([JSON.stringify(siteData, null, 2)], { type: 'application/json' });
+      const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'salman-farshi-hub-backup.json'; a.click();
+      showToast('Backup exported!');
+    }
+    function importJsonBackup(e) {
+      const f = e.target.files[0]; if (!f) return;
+      const r = new FileReader();
+      r.onload = () => {
+        const parsed = safeParse(r.result);
+        if (!parsed || !Array.isArray(parsed.projects)) { showToast('Invalid backup JSON.', 'error'); return; }
+        siteData = migrateData(parsed);
+        saveData('Restored JSON backup');
+        showToast('Backup restored!');
+        renderAdminTabContent();
+      };
+      r.readAsText(f);
+    }
+    async function resetDefaultsConfirm() {
+      if (!await confirmAction('Reset all site data back to defaults?')) return;
+      siteData = JSON.parse(JSON.stringify(DEFAULT_DATA));
+      saveData('Reset to defaults');
+      showToast('Defaults restored.');
+      renderAdminTabContent();
+    }
+
+    async function handleChangePassword(e) {
+      e.preventDefault();
+      const res = await AuthModule.changePassword(document.getElementById('cp-cur').value, document.getElementById('cp-new').value);
+      if (!res.ok) { showToast(res.error, 'error'); return; }
+      document.getElementById('cp-cur').value = '';
+      document.getElementById('cp-new').value = '';
+      saveData('Changed admin password (Local Demo Mode)');
+      showToast('Password updated!');
+    }
+
+    window.addEventListener('DOMContentLoaded', async () => {
+      await AuthModule.ensureSeededDemoAuth();
       initTheme();
       renderAll();
-      loadCmsDataIfAvailable();
       updateLiveClock();
       setInterval(updateLiveClock, 1000);
 
       document.getElementById('project-search').addEventListener('input', renderProjects);
       document.getElementById('project-status-filter').addEventListener('change', renderProjects);
       document.getElementById('project-sort').addEventListener('change', renderProjects);
-
       document.getElementById('mobile-menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
       document.querySelectorAll('.mobile-nav-link').forEach(a => a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
+
+      window.addEventListener('beforeinstallprompt', (e) => {
+        e.preventDefault();
+        deferredPrompt = e;
+        document.getElementById('pwa-install-banner').classList.remove('hidden');
+      });
+      document.getElementById('pwa-install-btn').addEventListener('click', async () => {
+        if (!deferredPrompt) return;
+        deferredPrompt.prompt();
+        await deferredPrompt.userChoice;
+        deferredPrompt = null;
+        document.getElementById('pwa-install-banner').classList.add('hidden');
+      });
+
+      if ('serviceWorker' in navigator) {
+        navigator.serviceWorker.register('./service-worker.js').catch(() => {});
+      }
     });
   </script>
 </body>
